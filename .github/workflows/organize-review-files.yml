@@ -363,7 +363,7 @@ jobs:
 
           expected = {"README.md"}
           helper = pathlib.Path("/tmp/apply_review_folder_organization.py")
-          namespace = {}
+          namespace = {"__file__": str(helper), "__name__": "review_helper"}
           exec(compile(helper.read_text(encoding="utf-8"), str(helper), "exec"), namespace)
           for name in namespace["FILES"]:
               expected.add(name)
