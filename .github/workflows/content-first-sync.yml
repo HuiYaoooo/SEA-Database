@@ -20,8 +20,8 @@ jobs:
         run: |
           set -euo pipefail
           payload="/tmp/content-first-20261017.tar.gz"
-          expected="fe73be8052e4f5cb7560e775e236e07922bf95262a2a0a3002033a3a138772da"
-          cat .sync/content-first-20261017.part-* > "$payload"
+          expected="65265cd31387ced0c969fa1680bd54beb844530430a790d69d067e4354cbd996"
+          cat .sync/content-first-20261017-nested.part-* > "$payload"
           printf '%s  %s\n' "$expected" "$payload" | sha256sum -c -
 
           stage="$(mktemp -d)"
@@ -46,16 +46,38 @@ jobs:
           PY
           rm "$stage/.payload-manifest.json"
 
-          find 数据 -mindepth 2 -maxdepth 2 -type d \
-            \( -name '废塑料贸易与海关数据' -o -name '国际贸易' \) \
-            -print0 | xargs -0 -r rm -rf
-          rm -f '政策文件/老挝/固废管理与塑料治理综合政策/order_0930_2019_lao_original.pdf'
-          rm -f '数据/斯洛文尼亚/待外部补证/2018-2024__SURS_municipal_plastic_2018_2024.csv'
-          rm -f '数据/斯洛文尼亚/待外部补证/2018-2024__SURS_activity_W074_2018_2024.csv'
+          find 数据 -mindepth 2 -maxdepth 2 -type d -name '废塑料贸易与海关数据' -print0 |
+            while IFS= read -r -d '' old; do
+              country_dir="$(dirname "$old")"
+              target="$country_dir/国际贸易/废塑料贸易与海关数据"
+              mkdir -p "$target"
+              cp -a "$old"/. "$target"/
+              rm -rf "$old"
+            done
+          find 数据 -mindepth 3 -maxdepth 3 -type f -path '*/国际贸易/*' -print0 |
+            while IFS= read -r -d '' file; do
+              target="$(dirname "$file")/废塑料贸易与海关数据"
+              mkdir -p "$target"
+              mv "$file" "$target/"
+            done
+
+          mkdir -p '政策文件/老挝/设施许可与执法监管政策'
+          if [ -f '政策文件/老挝/固废管理与塑料治理综合政策/order_0930_2019_lao_original.pdf' ]; then
+            mv -f '政策文件/老挝/固废管理与塑料治理综合政策/order_0930_2019_lao_original.pdf' \
+              '政策文件/老挝/设施许可与执法监管政策/'
+          fi
+          mkdir -p '数据/斯洛文尼亚/固废产生与收集数据'
+          for file in \
+            '2018-2024__SURS_municipal_plastic_2018_2024.csv' \
+            '2018-2024__SURS_activity_W074_2018_2024.csv'; do
+            if [ -f "数据/斯洛文尼亚/待外部补证/$file" ]; then
+              mv -f "数据/斯洛文尼亚/待外部补证/$file" \
+                "数据/斯洛文尼亚/固废产生与收集数据/$file"
+            fi
+          done
 
           cp -a "$stage"/. .
           rm -rf .sync
-          rm -f .github/workflows/content-first-sync.yml
 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
