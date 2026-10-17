@@ -348,23 +348,44 @@ jobs:
               main()
           PY
           python3 -m py_compile /tmp/apply_review_folder_organization.py
-          python3 /tmp/apply_review_folder_organization.py remote-move --root .
-
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No review-record changes to commit" >&2
-            exit 1
-          fi
-          python3 - <<'PY'
+          state="$(python3 - <<'PY'
           import pathlib
+          import runpy
+
+          root = pathlib.Path('.')
+          helper = runpy.run_path('/tmp/apply_review_folder_organization.py', run_name='review_helper')
+          names = set(helper['FILES'])
+          review = root / helper['REVIEW_DIR']
+          initial = not review.exists() and all((root / name).is_file() for name in names)
+          moved = review.is_dir() and all((review / name).is_file() for name in names) and not any((root / name).exists() for name in names)
+          actual = {path.name for path in review.iterdir() if path.is_file()} if review.is_dir() else set()
+          if moved and actual != names:
+              raise SystemExit(f'unexpected files in review directory: {sorted(actual ^ names)}')
+          if initial:
+              print('initial')
+          elif moved:
+              print('moved')
+          else:
+              raise SystemExit('repository is neither in the exact initial state nor the exact moved state')
+          PY
+          )"
+
+          if [ "$state" = 'initial' ]; then
+            python3 /tmp/apply_review_folder_organization.py remote-move --root .
+            git add -A
+            if git diff --cached --quiet; then
+              echo "No review-record changes to commit" >&2
+              exit 1
+            fi
+            python3 - <<'PY'
+          import pathlib
+          import runpy
           import subprocess
 
           expected = {"README.md"}
-          helper = pathlib.Path("/tmp/apply_review_folder_organization.py")
-          namespace = {"__file__": str(helper), "__name__": "review_helper"}
-          exec(compile(helper.read_text(encoding="utf-8"), str(helper), "exec"), namespace)
+          namespace = runpy.run_path('/tmp/apply_review_folder_organization.py', run_name='review_helper')
           for name in namespace["FILES"]:
               expected.add(name)
               expected.add(f"{namespace['REVIEW_DIR']}/{name}")
@@ -378,10 +399,17 @@ jobs:
                   f"missing={sorted(expected - actual)}\nextra={sorted(actual - expected)}"
               )
           PY
-
-          git commit -m 'Move review records into a dedicated folder'
-          git push origin HEAD:main
-          move_commit="$(git rev-parse HEAD)"
+            git commit -m 'Move review records into a dedicated folder'
+            git push origin HEAD:main
+            move_commit="$(git rev-parse HEAD)"
+          else
+            move_commit="$(git log -1 --format=%H --grep='^Move review records into a dedicated folder$')"
+            if ! [[ "$move_commit" =~ ^[0-9a-f]{40}$ ]]; then
+              echo "Could not resolve the existing move commit" >&2
+              exit 1
+            fi
+            echo "Review records are already moved; resuming with $move_commit"
+          fi
           echo "MOVE_COMMIT=$move_commit" >> "$GITHUB_ENV"
 
       - name: Update moved upload ledger
@@ -390,12 +418,15 @@ jobs:
           set -euo pipefail
           python3 /tmp/apply_review_folder_organization.py update-ledger \
             --root . --move-commit "$MOVE_COMMIT"
-          changed="$(git diff --name-only)"
-          if [ "$changed" != '复核记录/已上传文件清单.csv' ]; then
-            echo "Unexpected second-commit paths:" >&2
-            printf '%s\n' "$changed" >&2
-            exit 1
-          fi
+          python3 - <<'PY'
+          import subprocess
+
+          raw = subprocess.check_output(['git', 'diff', '--name-only', '-z']).decode()
+          changed = list(filter(None, raw.split('\0')))
+          expected = ['复核记录/已上传文件清单.csv']
+          if changed != expected:
+              raise SystemExit(f'Unexpected second-commit paths: {changed}')
+          PY
           git add -- '复核记录/已上传文件清单.csv'
           git commit -m 'Update upload ledger after review-folder migration'
           git push origin HEAD:main
