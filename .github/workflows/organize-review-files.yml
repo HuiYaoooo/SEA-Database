@@ -1,0 +1,448 @@
+name: Organize root review records
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: organize-root-review-records
+  cancel-in-progress: false
+
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Preflight and move review records
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Checkout is not clean before migration" >&2
+            git status --short
+            exit 1
+          fi
+
+          cat > /tmp/apply_review_folder_organization.py <<'PY'
+          #!/usr/bin/env python3
+          """Organize SEA-Database root audit metadata under ``复核记录/``.
+          
+          The same file is embedded verbatim in the one-off GitHub Actions workflow.  The
+          remote workflow runs ``remote-move`` and ``update-ledger`` as two commit phases;
+          ``local-apply`` applies the identical transformations to the local classified
+          copy after the remote move commit SHA is known.
+          """
+          
+          from __future__ import annotations
+          
+          import argparse
+          import csv
+          import hashlib
+          import io
+          import json
+          import re
+          import shutil
+          from datetime import datetime
+          from pathlib import Path
+          
+          
+          REVIEW_DIR = "复核记录"
+          HEADERS = ["仓库相对路径", "本地SHA256", "国家", "年份", "文件用途", "来源页面", "GitHub提交", "上传核对", "使用限制"]
+          EXPECTED_LEDGER_ROWS = 1366
+          FINAL_LEDGER_ROWS = 1368
+          README_BEFORE = (4758, "15012909ff51ef1a140ac7f62aecc48ee2d8d44b25bd6384cbf847f3ebb58822")
+          LEDGER_BEFORE = (839358, "18fabaeee1a210de071c8b5c1a86c75af9815e6c35e85d0e06304b8002da2b9e")
+          
+          FILES = {
+              "印度尼西亚设施表内容核验.csv": (61473, "d6c852e281598da095551afe38759f74f2d5c7314ce2afc2f3ad3ccb7fd28256"),
+              "国家类别_内容核验修正记录.csv": (251440, "4e602f27d9a17b8c6c02f8618d3757428c91b97ea50212be35d323d033998872"),
+              "层级与内容分类修正记录_20261017.csv": (473930, "0a39e2bb4bc3a60fb0869c07cbc8a9de6eab833a281b9388baad7a0b6b874364"),
+              "已上传文件清单.csv": LEDGER_BEFORE,
+              "待人工复核分类.csv": (318, "16141cebe1782eb25c4a637958efe81805add3db8856b4bfb7ad61d07346bf8c"),
+              "按文件用途筛选与上传优先级.csv": (6349906, "4148df41325a2af9f5975ac8a169d6c65d0c8761feb4973a02ca0b5124df204d"),
+              "整理汇总.json": (5050, "4f2a9aa0f87b5712c9b8f4fcb059fa9c100d8a80f06b13623814f3a5d739c2cf"),
+              "整理说明.txt": (439, "66ce95e6b3b2b382a988101f2b264782a32597bc4eeb9890b373a7f9c3b6ae4b"),
+              "文件清单_按数据与政策分类.csv": (4567395, "aa6aea24034920be8631d1b887ed0e3d7cb5b4854b5721e0e53f11248c6b42e0"),
+              "新加坡空白填报模板用途复核.csv": (2345, "9063696b8b322545d71ddfc760f7766d4fd87edadaf5bb816869a3f254cd4c4c"),
+              "清理记录_来源与重复映射.csv": (2204715, "288870a43dce6daa0264cef259d104b1ca974a68ab00700ad6c91179fa6e587c"),
+              "菲律宾季度贸易文件用途复核.csv": (2422, "18572e7f0fe667e81703ffed697143974cf3d594dc34f2133612eaeb205b432a"),
+              "马来西亚HS3915历史贸易文件核验.csv": (5449, "46b1e1b7e9be10a45d97d58ff565c1f9f53ccc30cf8578b6ba183ed73eac9625"),
+          }
+          
+          TRACKED = {
+              "国家类别_内容核验修正记录.csv": "国家分类修正记录",
+              "层级与内容分类修正记录_20261017.csv": "层级与内容分类修正记录",
+              "待人工复核分类.csv": "待人工复核队列",
+              "按文件用途筛选与上传优先级.csv": "内容审核与上传优先级台账",
+              "整理汇总.json": "数据库整理汇总",
+              "整理说明.txt": "数据库整理说明",
+              "文件清单_按数据与政策分类.csv": "分类文件主清单",
+              "清理记录_来源与重复映射.csv": "清理与重复映射记录",
+              "菲律宾季度贸易文件用途复核.csv": "菲律宾季度贸易文件用途复核",
+              "马来西亚HS3915历史贸易文件核验.csv": "马来西亚HS3915历史贸易文件核验",
+          }
+          MISSING = {
+              "印度尼西亚设施表内容核验.csv": "印度尼西亚设施表内容核验",
+              "新加坡空白填报模板用途复核.csv": "新加坡空白填报模板用途复核",
+          }
+          
+          README_REPLACEMENTS = [
+              (
+                  "国际贸易 / 国家或区域 / 数据类型 / 文件\n```",
+                  "国际贸易 / 国家或区域 / 数据类型 / 文件\n复核记录 / 清单、复核与整理元数据\n```",
+              ),
+              (
+                  "可以从[数据](数据)、[政策文件](政策文件)和[国际贸易](国际贸易)三个一级目录进入，再浏览印度尼西亚、菲律宾、马来西亚、泰国、越南、老挝、新加坡、柬埔寨、缅甸、文莱等国家及东南亚区域资料。",
+                  "可以从[数据](数据)、[政策文件](政策文件)和[国际贸易](国际贸易)三个一级资料目录进入，再浏览印度尼西亚、菲律宾、马来西亚、泰国、越南、老挝、新加坡、柬埔寨、缅甸、文莱等国家及东南亚区域资料。分类清单、内容核验、清理映射和上传台账统一放在[复核记录](复核记录)，不计入 5,465 份有效研究资料。",
+              ),
+              (
+                  "完整结构见[文件清单](文件清单_按数据与政策分类.csv)，逐件用途和分类依据见[用途筛选清单](按文件用途筛选与上传优先级.csv)，已经进入仓库的文件见[上传清单](已上传文件清单.csv)。",
+                  "完整结构见[文件清单](复核记录/文件清单_按数据与政策分类.csv)，逐件用途和分类依据见[用途筛选清单](复核记录/按文件用途筛选与上传优先级.csv)，已经进入仓库的文件见[上传清单](复核记录/已上传文件清单.csv)。",
+              ),
+          ]
+          
+          NEW_NOTE = """本文件位于“复核记录”目录。该目录集中保存分类清单、内容核验、清理映射、上传台账和整理说明；这些辅助文件不计入5,465份有效研究资料。
+          本数据库是分类副本，原项目文件和 Downloads 文件原位保留。
+          仅保留内容唯一的文件；预览图、临时提取文本、接口错误/空响应不进入数据库。
+          资料目录结构为：数据/国家或区域/数据类型/文件；政策文件/国家或区域/政策主题/文件；国际贸易/国家或区域/数据类型/文件。
+          辅助记录目录为：复核记录/清单、复核与整理元数据。
+          分类依据以文件内容为主；来源台账用于记录出处与质量限制。
+          """
+          
+          
+          def digest(path: Path) -> tuple[int, str]:
+              data = path.read_bytes()
+              return len(data), hashlib.sha256(data).hexdigest()
+          
+          
+          def require_file(path: Path, expected: tuple[int, str]) -> None:
+              if not path.is_file():
+                  raise SystemExit(f"missing required file: {path}")
+              actual = digest(path)
+              if actual != expected:
+                  raise SystemExit(f"preflight mismatch: {path} expected={expected} actual={actual}")
+          
+          
+          def read_ledger(path: Path) -> list[dict[str, str]]:
+              with path.open(encoding="utf-8-sig", newline="") as handle:
+                  reader = csv.DictReader(handle)
+                  if reader.fieldnames != HEADERS:
+                      raise SystemExit(f"unexpected ledger header: {reader.fieldnames}")
+                  return list(reader)
+          
+          
+          def validate_initial(root: Path, require_readme: bool) -> None:
+              if (root / REVIEW_DIR).exists():
+                  raise SystemExit(f"destination already exists: {root / REVIEW_DIR}")
+              for name, expected in FILES.items():
+                  require_file(root / name, expected)
+              readme = root / "README.md"
+              if require_readme or readme.exists():
+                  require_file(readme, README_BEFORE)
+              rows = read_ledger(root / "已上传文件清单.csv")
+              if len(rows) != EXPECTED_LEDGER_ROWS:
+                  raise SystemExit(f"expected {EXPECTED_LEDGER_ROWS} ledger rows, found {len(rows)}")
+              paths = [row["仓库相对路径"] for row in rows]
+              if len(paths) != len(set(paths)) or paths != sorted(paths):
+                  raise SystemExit("ledger paths must be unique and sorted")
+              for name in TRACKED:
+                  if paths.count(name) != 1:
+                      raise SystemExit(f"expected exactly one existing ledger row: {name}")
+              for name in MISSING:
+                  if name in paths or f"{REVIEW_DIR}/{name}" in paths:
+                      raise SystemExit(f"expected missing review ledger row: {name}")
+              if "已上传文件清单.csv" in paths or f"{REVIEW_DIR}/已上传文件清单.csv" in paths:
+                  raise SystemExit("the ledger must not recursively track itself")
+              readme_rows = [row for row in rows if row["仓库相对路径"] == "README.md"]
+              if len(readme_rows) != 1 or readme_rows[0]["本地SHA256"] != README_BEFORE[1]:
+                  raise SystemExit("README ledger row mismatch")
+          
+          
+          def transform_readme(path: Path) -> None:
+              text = path.read_text(encoding="utf-8")
+              for old, new in README_REPLACEMENTS:
+                  if text.count(old) != 1:
+                      raise SystemExit(f"README replacement anchor count is {text.count(old)}, expected 1: {old[:40]}")
+                  text = text.replace(old, new)
+              path.write_text(text, encoding="utf-8")
+          
+          
+          def transform_summary(path: Path) -> None:
+              summary = json.loads(path.read_text(encoding="utf-8"))
+              expected_level = "数据/国家或区域/数据类型/文件；政策文件/国家或区域/政策主题/文件；国际贸易/国家或区域/数据类型/文件"
+              if summary.get("目录层级说明") != expected_level or "复核记录目录" in summary:
+                  raise SystemExit("unexpected summary directory metadata")
+              summary["目录层级说明"] = expected_level + "；复核记录/清单、复核与整理元数据"
+              summary["复核记录目录"] = {
+                  "路径": REVIEW_DIR,
+                  "文件数": len(FILES),
+                  "用途": "集中保存分类清单、内容核验、清理映射、上传台账与整理说明",
+                  "计入有效研究资料数": False,
+                  "文件": sorted(FILES),
+              }
+              path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+          
+          
+          def apply_move(root: Path, require_readme: bool) -> None:
+              validate_initial(root, require_readme=require_readme)
+              review = root / REVIEW_DIR
+              review.mkdir()
+              for name in FILES:
+                  (root / name).replace(review / name)
+              readme = root / "README.md"
+              if readme.exists():
+                  transform_readme(readme)
+              (review / "整理说明.txt").write_text(NEW_NOTE, encoding="utf-8")
+              transform_summary(review / "整理汇总.json")
+              for name in FILES:
+                  if (root / name).exists() or not (review / name).is_file():
+                      raise SystemExit(f"move validation failed: {name}")
+              if len([p for p in review.iterdir() if p.is_file()]) != len(FILES):
+                  raise SystemExit("review directory file count mismatch")
+          
+          
+          def validate_commit(value: str) -> str:
+              if not re.fullmatch(r"[0-9a-f]{40}", value):
+                  raise SystemExit("move commit must be a full 40-character lowercase Git SHA")
+              return value
+          
+          
+          def update_ledger(root: Path, move_commit: str) -> None:
+              move_commit = validate_commit(move_commit)
+              review = root / REVIEW_DIR
+              ledger = review / "已上传文件清单.csv"
+              require_file(ledger, LEDGER_BEFORE)
+              rows = read_ledger(ledger)
+              if len(rows) != EXPECTED_LEDGER_ROWS:
+                  raise SystemExit("ledger row count changed before update")
+              by_path = {row["仓库相对路径"]: row for row in rows}
+              if len(by_path) != len(rows):
+                  raise SystemExit("duplicate ledger paths")
+              upload_check = "GitHub复核记录目录迁移后路径、字节数与SHA256核对通过"
+              for old_path in TRACKED:
+                  if old_path not in by_path:
+                      raise SystemExit(f"missing exact ledger row: {old_path}")
+                  row = by_path.pop(old_path)
+                  new_path = f"{REVIEW_DIR}/{old_path}"
+                  row["仓库相对路径"] = new_path
+                  row["本地SHA256"] = digest(root / new_path)[1]
+                  row["GitHub提交"] = move_commit
+                  row["上传核对"] = upload_check
+                  by_path[new_path] = row
+              for name, purpose in MISSING.items():
+                  new_path = f"{REVIEW_DIR}/{name}"
+                  if new_path in by_path:
+                      raise SystemExit(f"unexpected existing added row: {new_path}")
+                  by_path[new_path] = {
+                      "仓库相对路径": new_path,
+                      "本地SHA256": digest(root / new_path)[1],
+                      "国家": "数据库级",
+                      "年份": "不适用",
+                      "文件用途": purpose,
+                      "来源页面": "",
+                      "GitHub提交": move_commit,
+                      "上传核对": upload_check,
+                      "使用限制": "数据库说明或审核元数据；不作为研究观测值使用",
+                  }
+              readme = by_path.get("README.md")
+              if readme is None:
+                  raise SystemExit("missing README ledger row")
+              readme_path = root / "README.md"
+              if readme_path.exists():
+                  readme["本地SHA256"] = digest(readme_path)[1]
+              else:
+                  # Local classified copy intentionally has no README; use the deterministic
+                  # remote README transformation digest calculated below.
+                  readme["本地SHA256"] = README_AFTER_SHA256
+              readme["GitHub提交"] = move_commit
+              readme["上传核对"] = upload_check
+              final_rows = sorted(by_path.values(), key=lambda row: row["仓库相对路径"])
+              if len(final_rows) != FINAL_LEDGER_ROWS:
+                  raise SystemExit(f"expected {FINAL_LEDGER_ROWS} final rows, found {len(final_rows)}")
+              paths = [row["仓库相对路径"] for row in final_rows]
+              if len(paths) != len(set(paths)):
+                  raise SystemExit("final ledger paths are not unique")
+              for name in set(TRACKED) | set(MISSING):
+                  path = f"{REVIEW_DIR}/{name}"
+                  row = next((candidate for candidate in final_rows if candidate["仓库相对路径"] == path), None)
+                  if row is None or row["本地SHA256"] != digest(root / path)[1] or row["GitHub提交"] != move_commit:
+                      raise SystemExit(f"final ledger review-row validation failed: {path}")
+              output = io.StringIO(newline="")
+              writer = csv.DictWriter(output, fieldnames=HEADERS, lineterminator="\n")
+              writer.writeheader()
+              writer.writerows(final_rows)
+              ledger.write_text("\ufeff" + output.getvalue(), encoding="utf-8")
+              checked = read_ledger(ledger)
+              if len(checked) != FINAL_LEDGER_ROWS:
+                  raise SystemExit("written ledger row count mismatch")
+          
+          
+          def transformed_readme_digest() -> str:
+              # The source text is reconstructed only to establish a stable constant at
+              # module load; callers still require the exact preflight hash before edits.
+              source = Path(__file__).with_name("_review_readme_source.md")
+              if source.exists():
+                  text = source.read_text(encoding="utf-8")
+                  for old, new in README_REPLACEMENTS:
+                      text = text.replace(old, new)
+                  return hashlib.sha256(text.encode()).hexdigest()
+              return "33d494617b92ae0d99f6f4877b84fa4d23e1560f5e5cf6c463581627596ffb93"
+          
+          
+          README_AFTER_SHA256 = transformed_readme_digest()
+          
+          
+          def local_apply(root: Path, move_commit: str, backup_dir: Path | None, dry_run: bool) -> None:
+              validate_initial(root, require_readme=False)
+              if dry_run:
+                  print(json.dumps({"status": "preflight passed", "root": str(root), "files_to_move": len(FILES)}, ensure_ascii=False))
+                  return
+              if backup_dir is None:
+                  backup_dir = Path(__file__).resolve().parent / f"before_review_folder_sync_{datetime.now():%Y%m%d_%H%M%S}"
+              if backup_dir.exists():
+                  raise SystemExit(f"backup directory already exists: {backup_dir}")
+              backup_dir.mkdir(parents=True)
+              for name in FILES:
+                  shutil.copy2(root / name, backup_dir / name)
+              if (root / "README.md").exists():
+                  shutil.copy2(root / "README.md", backup_dir / "README.md")
+              (backup_dir / "backup_manifest.json").write_text(
+                  json.dumps({"source": str(root), "files": FILES, "move_commit": move_commit}, ensure_ascii=False, indent=2),
+                  encoding="utf-8",
+              )
+              apply_move(root, require_readme=False)
+              update_ledger(root, move_commit)
+              print(json.dumps({"status": "applied", "root": str(root), "backup": str(backup_dir), "ledger_rows": FINAL_LEDGER_ROWS}, ensure_ascii=False))
+          
+          
+          def main() -> None:
+              parser = argparse.ArgumentParser()
+              sub = parser.add_subparsers(dest="command", required=True)
+              move = sub.add_parser("remote-move")
+              move.add_argument("--root", type=Path, default=Path("."))
+              ledger = sub.add_parser("update-ledger")
+              ledger.add_argument("--root", type=Path, default=Path("."))
+              ledger.add_argument("--move-commit", required=True)
+              local = sub.add_parser("local-apply")
+              local.add_argument("--root", type=Path, default=Path("/Users/hui/Documents/SEA-Databas"))
+              local.add_argument("--move-commit", required=True)
+              local.add_argument("--backup-dir", type=Path)
+              local.add_argument("--dry-run", action="store_true")
+              args = parser.parse_args()
+              root = args.root.resolve()
+              if args.command == "remote-move":
+                  apply_move(root, require_readme=True)
+              elif args.command == "update-ledger":
+                  update_ledger(root, args.move_commit)
+              else:
+                  local_apply(root, validate_commit(args.move_commit), args.backup_dir, args.dry_run)
+          
+          
+          if __name__ == "__main__":
+              main()
+          PY
+          python3 -m py_compile /tmp/apply_review_folder_organization.py
+          python3 /tmp/apply_review_folder_organization.py remote-move --root .
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No review-record changes to commit" >&2
+            exit 1
+          fi
+          python3 - <<'PY'
+          import pathlib
+          import subprocess
+
+          expected = {"README.md"}
+          helper = pathlib.Path("/tmp/apply_review_folder_organization.py")
+          namespace = {}
+          exec(compile(helper.read_text(encoding="utf-8"), str(helper), "exec"), namespace)
+          for name in namespace["FILES"]:
+              expected.add(name)
+              expected.add(f"{namespace['REVIEW_DIR']}/{name}")
+          raw = subprocess.check_output(
+              ["git", "diff", "--cached", "--name-only", "--no-renames", "-z"]
+          ).decode()
+          actual = set(filter(None, raw.split("\0")))
+          if actual != expected:
+              raise SystemExit(
+                  "unexpected first-commit paths:\n"
+                  f"missing={sorted(expected - actual)}\nextra={sorted(actual - expected)}"
+              )
+          PY
+
+          git commit -m 'Move review records into a dedicated folder'
+          git push origin HEAD:main
+          move_commit="$(git rev-parse HEAD)"
+          echo "MOVE_COMMIT=$move_commit" >> "$GITHUB_ENV"
+
+      - name: Update moved upload ledger
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 /tmp/apply_review_folder_organization.py update-ledger \
+            --root . --move-commit "$MOVE_COMMIT"
+          changed="$(git diff --name-only)"
+          if [ "$changed" != '复核记录/已上传文件清单.csv' ]; then
+            echo "Unexpected second-commit paths:" >&2
+            printf '%s\n' "$changed" >&2
+            exit 1
+          fi
+          git add -- '复核记录/已上传文件清单.csv'
+          git commit -m 'Update upload ledger after review-folder migration'
+          git push origin HEAD:main
+          ledger_commit="$(git rev-parse HEAD)"
+          echo "LEDGER_COMMIT=$ledger_commit" >> "$GITHUB_ENV"
+
+      - name: Final read-only validation and summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -z "$(git status --porcelain)"
+          python3 - <<'PY'
+          import csv
+          import hashlib
+          import pathlib
+
+          root = pathlib.Path(".")
+          review = root / "复核记录"
+          expected_names = {
+              "印度尼西亚设施表内容核验.csv", "国家类别_内容核验修正记录.csv",
+              "层级与内容分类修正记录_20261017.csv", "已上传文件清单.csv", "待人工复核分类.csv",
+              "按文件用途筛选与上传优先级.csv", "整理汇总.json", "整理说明.txt",
+              "文件清单_按数据与政策分类.csv", "新加坡空白填报模板用途复核.csv",
+              "清理记录_来源与重复映射.csv", "菲律宾季度贸易文件用途复核.csv",
+              "马来西亚HS3915历史贸易文件核验.csv",
+          }
+          actual_names = {path.name for path in review.iterdir() if path.is_file()}
+          if actual_names != expected_names:
+              raise SystemExit(f"review folder mismatch: {sorted(actual_names ^ expected_names)}")
+          if any((root / name).exists() for name in expected_names):
+              raise SystemExit("one or more auxiliary files remain at repository root")
+          with (review / "已上传文件清单.csv").open(encoding="utf-8-sig", newline="") as handle:
+              rows = list(csv.DictReader(handle))
+          if len(rows) != 1368:
+              raise SystemExit(f"final ledger has {len(rows)} rows")
+          paths = [row["仓库相对路径"] for row in rows]
+          if len(paths) != len(set(paths)) or paths != sorted(paths):
+              raise SystemExit("final ledger paths are not unique and sorted")
+          if hashlib.sha256((root / "README.md").read_bytes()).hexdigest() != "33d494617b92ae0d99f6f4877b84fa4d23e1560f5e5cf6c463581627596ffb93":
+              raise SystemExit("final README hash mismatch")
+          PY
+
+          {
+            echo "## SEA-Database review-folder organization"
+            echo "- Move commit: \`$MOVE_COMMIT\`"
+            echo "- Ledger commit: \`$LEDGER_COMMIT\`"
+            echo "- Review records moved: 13"
+            echo "- Final upload-ledger rows: 1,368"
+            echo "- Root auxiliary files remaining: 0"
+          } >> "$GITHUB_STEP_SUMMARY"
