@@ -110,7 +110,11 @@ jobs:
                   print(f"  MISSING {relative_path}")
               raise SystemExit("preflight old nested trade set is incomplete")
 
-          manifest = json.loads(pathlib.Path("/tmp/payload-manifest.json").read_text(encoding="utf-8"))
+          manifest = json.loads(
+              pathlib.Path("/tmp/international-trade-root-20261017.manifest.json").read_text(
+                  encoding="utf-8"
+              )
+          )
           payload_hashes = {
               expected["sha256"]
               for expected in manifest["files"].values()
