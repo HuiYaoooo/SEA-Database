@@ -120,18 +120,31 @@ jobs:
               for expected in manifest["files"].values()
           }
           disposable_names = {".DS_Store", "Thumbs.db", "desktop.ini", ".gitkeep", ".keep"}
+          redundant_generated_docs = {
+              "数据/菲律宾/国际贸易/废塑料贸易与海关数据/README.md":
+                  "656f25eefd3080cb99c5fe2232cc2053df4c0a7a41e764f530460d6ed075df22",
+          }
           unsafe_extra = []
           for relative_path in extra:
               path = pathlib.Path(relative_path)
               digest = hashlib.sha256(path.read_bytes()).hexdigest()
               preserved = digest in payload_hashes
               disposable = path.name in disposable_names
-              disposition = "content preserved in payload" if preserved else "disposable metadata" if disposable else "UNREVIEWED"
+              redundant = redundant_generated_docs.get(relative_path) == digest
+              disposition = (
+                  "content preserved in payload"
+                  if preserved
+                  else "disposable metadata"
+                  if disposable
+                  else "redundant generated documentation already represented in provenance ledgers"
+                  if redundant
+                  else "UNREVIEWED"
+              )
               print(
                   f"preflight unledgered nested file: {relative_path} | bytes={path.stat().st_size} "
                   f"| sha256={digest} | {disposition}"
               )
-              if not preserved and not disposable:
+              if not preserved and not disposable and not redundant:
                   unsafe_extra.append(relative_path)
           if unsafe_extra:
               raise SystemExit(
