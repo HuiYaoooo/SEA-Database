@@ -78,6 +78,9 @@ jobs:
           PY
 
           python3 - <<'PY'
+          import csv
+          import hashlib
+          import json
           import pathlib
 
           data_root = pathlib.Path("数据")
@@ -86,10 +89,55 @@ jobs:
               for path in data_root.glob("*/国际贸易/**/*")
               if path.is_file()
           ]
+          old_paths = {path.as_posix() for path in old_files}
+          with pathlib.Path("已上传文件清单.csv").open(encoding="utf-8-sig", newline="") as handle:
+              ledger_rows = list(csv.DictReader(handle))
+          ledger_old_paths = {
+              row["仓库相对路径"]
+              for row in ledger_rows
+              if row["仓库相对路径"].startswith("数据/")
+              and "/国际贸易/" in row["仓库相对路径"]
+          }
+          if len(ledger_old_paths) != 526:
+              raise SystemExit(
+                  f"preflight expected 526 ledgered old nested trade files, found {len(ledger_old_paths)}"
+              )
+          missing = sorted(ledger_old_paths - old_paths)
+          extra = sorted(old_paths - ledger_old_paths)
+          if missing:
+              print("preflight ledger paths missing from repository:")
+              for relative_path in missing:
+                  print(f"  MISSING {relative_path}")
+              raise SystemExit("preflight old nested trade set is incomplete")
+
+          manifest = json.loads(pathlib.Path("/tmp/payload-manifest.json").read_text(encoding="utf-8"))
+          payload_hashes = {
+              expected["sha256"]
+              for expected in manifest["files"].values()
+          }
+          disposable_names = {".DS_Store", "Thumbs.db", "desktop.ini", ".gitkeep", ".keep"}
+          unsafe_extra = []
+          for relative_path in extra:
+              path = pathlib.Path(relative_path)
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              preserved = digest in payload_hashes
+              disposable = path.name in disposable_names
+              disposition = "content preserved in payload" if preserved else "disposable metadata" if disposable else "UNREVIEWED"
+              print(
+                  f"preflight unledgered nested file: {relative_path} | bytes={path.stat().st_size} "
+                  f"| sha256={digest} | {disposition}"
+              )
+              if not preserved and not disposable:
+                  unsafe_extra.append(relative_path)
+          if unsafe_extra:
+              raise SystemExit(
+                  "preflight found unledgered nested trade files whose content is not preserved"
+              )
+
           new_root = pathlib.Path("国际贸易")
           new_files = [path for path in new_root.rglob("*") if path.is_file()] if new_root.exists() else []
-          if len(old_files) != 526:
-              raise SystemExit(f"preflight expected 526 old nested trade files, found {len(old_files)}")
+          if len(old_files) != len(ledger_old_paths) + len(extra):
+              raise SystemExit("preflight old nested trade count changed during validation")
           if new_files:
               raise SystemExit(f"preflight expected no root trade files, found {len(new_files)}")
           PY
@@ -203,4 +251,3 @@ jobs:
             echo "- Old nested trade paths: 0"
             echo "- Malaysia workbook: uploaded at the user-selected path"
           } >> "$GITHUB_STEP_SUMMARY"
-
