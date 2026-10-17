@@ -19,8 +19,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          payload=".sync/content-first-20261017.tar.gz"
+          payload="/tmp/content-first-20261017.tar.gz"
           expected="fe73be8052e4f5cb7560e775e236e07922bf95262a2a0a3002033a3a138772da"
+          cat .sync/content-first-20261017.part-* > "$payload"
           printf '%s  %s\n' "$expected" "$payload" | sha256sum -c -
 
           stage="$(mktemp -d)"
