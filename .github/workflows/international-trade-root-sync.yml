@@ -1,0 +1,206 @@
+name: Apply international-trade root hierarchy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: international-trade-root-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify payload, migrate hierarchy, and update ledger
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          payload="/tmp/international-trade-root-20261017.tar.gz"
+          manifest_copy="/tmp/international-trade-root-20261017.manifest.json"
+          ledger_template="/tmp/uploaded-ledger-template.csv"
+          expected_archive_sha="5fd376459b1afc5f0e354a609cfec4a22603ee196543e1511b1b137e3c548259"
+          parts=(.sync/international-trade-root-20261017.part-*)
+          if [ "${#parts[@]}" -ne 4 ]; then
+            echo "Expected four payload parts; found ${#parts[@]}" >&2
+            exit 1
+          fi
+          cat "${parts[@]}" > "$payload"
+          printf '%s  %s\n' "$expected_archive_sha" "$payload" | sha256sum -c -
+
+          stage="$(mktemp -d)"
+          tar -xzf "$payload" -C "$stage"
+          cp "$stage/.payload-manifest.json" "$manifest_copy"
+          cp "$stage/.uploaded-ledger-template.csv" "$ledger_template"
+
+          python3 - "$stage" <<'PY'
+          import hashlib
+          import json
+          import pathlib
+          import sys
+
+          stage = pathlib.Path(sys.argv[1])
+          manifest = json.loads((stage / ".payload-manifest.json").read_text(encoding="utf-8"))
+          if manifest["payload"] != "international-trade-root-20261017":
+              raise SystemExit("unexpected payload identity")
+          if manifest["file_count"] != 1162 or len(manifest["files"]) != 1162:
+              raise SystemExit("payload file count mismatch")
+          if manifest["international_trade_files"] != 1150:
+              raise SystemExit("international-trade count mismatch")
+          if manifest["trade_type_counts"] != {
+              "废塑料贸易与海关数据": 579,
+              "研究加工与衍生成果": 495,
+              "来源台账与质量核验": 76,
+          }:
+              raise SystemExit("international-trade type counts mismatch")
+
+          for relative_path, expected in manifest["files"].items():
+              path = stage / relative_path
+              if not path.is_file():
+                  raise SystemExit(f"missing payload member: {relative_path}")
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              if digest != expected["sha256"] or path.stat().st_size != expected["bytes"]:
+                  raise SystemExit(f"payload member mismatch: {relative_path}")
+
+          ledger = stage / manifest["ledger_template"]["name"]
+          ledger_data = ledger.read_bytes()
+          expected = manifest["ledger_template"]
+          if len(ledger_data) != expected["bytes"] or hashlib.sha256(ledger_data).hexdigest() != expected["sha256"]:
+              raise SystemExit("uploaded-ledger template mismatch")
+          PY
+
+          python3 - <<'PY'
+          import pathlib
+
+          data_root = pathlib.Path("数据")
+          old_files = [
+              path
+              for path in data_root.glob("*/国际贸易/**/*")
+              if path.is_file()
+          ]
+          new_root = pathlib.Path("国际贸易")
+          new_files = [path for path in new_root.rglob("*") if path.is_file()] if new_root.exists() else []
+          if len(old_files) != 526:
+              raise SystemExit(f"preflight expected 526 old nested trade files, found {len(old_files)}")
+          if new_files:
+              raise SystemExit(f"preflight expected no root trade files, found {len(new_files)}")
+          PY
+
+          find 数据 -mindepth 2 -maxdepth 2 -type d -name '国际贸易' -print0 |
+            while IFS= read -r -d '' directory; do
+              rm -rf "$directory"
+            done
+          rm -rf 国际贸易
+          rm -f \
+            '数据/马来西亚/生活垃圾填埋与分类回收（Act 672地区）/2014-2018__SWCorp_Act672地区生活垃圾填埋与分类回收__Mendeley_V1.xlsx' \
+            '数据/马来西亚/固废产生与收集数据/2014-2018州层面的生活垃圾去向Waste generation.xlsx'
+
+          rm "$stage/.payload-manifest.json" "$stage/.uploaded-ledger-template.csv"
+          cp -a "$stage"/. .
+          rm -rf .sync
+
+          python3 - "$manifest_copy" <<'PY'
+          import collections
+          import hashlib
+          import json
+          import pathlib
+          import sys
+
+          manifest = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+          for relative_path, expected in manifest["files"].items():
+              path = pathlib.Path(relative_path)
+              if not path.is_file():
+                  raise SystemExit(f"final repository missing: {relative_path}")
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              if digest != expected["sha256"] or path.stat().st_size != expected["bytes"]:
+                  raise SystemExit(f"final repository mismatch: {relative_path}")
+
+          trade_root = pathlib.Path("国际贸易")
+          trade_files = [path for path in trade_root.rglob("*") if path.is_file()]
+          if len(trade_files) != 1150:
+              raise SystemExit(f"final international-trade count is {len(trade_files)}")
+          type_counts = collections.Counter(path.relative_to(trade_root).parts[1] for path in trade_files)
+          if type_counts != collections.Counter(manifest["trade_type_counts"]):
+              raise SystemExit(f"final international-trade type counts differ: {dict(type_counts)}")
+          if any(len(path.relative_to(pathlib.Path('.')).parts) < 4 for path in trade_files):
+              raise SystemExit("final international-trade hierarchy is too shallow")
+
+          old_files = [path for path in pathlib.Path("数据").glob("*/国际贸易/**/*") if path.is_file()]
+          old_dirs = [path for path in pathlib.Path("数据").glob("*/国际贸易") if path.is_dir()]
+          if old_files or old_dirs:
+              raise SystemExit(f"obsolete nested trade paths remain: files={len(old_files)}, dirs={len(old_dirs)}")
+
+          malaysia = pathlib.Path(manifest["malaysia_path"])
+          if not malaysia.is_file() or hashlib.sha256(malaysia.read_bytes()).hexdigest() != manifest["malaysia_sha256"]:
+              raise SystemExit("Malaysia waste workbook missing or changed")
+          obsolete = pathlib.Path(
+              "数据/马来西亚/生活垃圾填埋与分类回收（Act 672地区）/"
+              "2014-2018__SWCorp_Act672地区生活垃圾填埋与分类回收__Mendeley_V1.xlsx"
+          )
+          if obsolete.exists():
+              raise SystemExit("obsolete renamed Malaysia workbook still exists")
+          PY
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No database changes to commit" >&2
+            exit 1
+          fi
+          git commit -m 'Move international trade to a root hierarchy'
+          git push origin HEAD:main
+          data_commit="$(git rev-parse HEAD)"
+
+          python3 - "$ledger_template" "$data_commit" <<'PY'
+          import csv
+          import io
+          import pathlib
+          import sys
+
+          template = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8-sig")
+          commit = sys.argv[2]
+          placeholder = "__DATA_COMMIT__"
+          if placeholder not in template:
+              raise SystemExit("uploaded-ledger template has no commit placeholder")
+          rendered = template.replace(placeholder, commit)
+          rows = list(csv.DictReader(io.StringIO(rendered)))
+          root_trade = [row for row in rows if row["仓库相对路径"].startswith("国际贸易/")]
+          old_nested = [
+              row for row in rows
+              if row["仓库相对路径"].startswith("数据/")
+              and "/国际贸易/" in row["仓库相对路径"]
+          ]
+          malaysia = (
+              "数据/马来西亚/固废产生与收集数据/"
+              "2014-2018州层面的生活垃圾去向Waste generation.xlsx"
+          )
+          if len(root_trade) != 1150 or old_nested:
+              raise SystemExit("rendered uploaded ledger hierarchy mismatch")
+          if sum(row["仓库相对路径"] == malaysia for row in rows) != 1:
+              raise SystemExit("rendered uploaded ledger lacks the Malaysia workbook")
+          pathlib.Path("已上传文件清单.csv").write_text("\ufeff" + rendered, encoding="utf-8")
+          PY
+
+          git add 已上传文件清单.csv
+          git commit -m 'Update uploaded file ledger after hierarchy migration'
+          git push origin HEAD:main
+          ledger_commit="$(git rev-parse HEAD)"
+
+          {
+            echo "## SEA-Database hierarchy sync"
+            echo "- Data commit: \`$data_commit\`"
+            echo "- Ledger commit: \`$ledger_commit\`"
+            echo "- International trade: 1,150 files"
+            echo "- Old nested trade paths: 0"
+            echo "- Malaysia workbook: uploaded at the user-selected path"
+          } >> "$GITHUB_STEP_SUMMARY"
+
