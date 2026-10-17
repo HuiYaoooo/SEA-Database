@@ -1,0 +1,18 @@
+﻿country_iso,from_year,to_year,indicator,old_same_original_hs_version,new_same_original_hs_version,old_comparison_grade,new_comparison_grade,mass_change_t_unchanged,basis
+BRN,2016,2017,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,2.715612,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+IDN,2016,2017,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,18146.335189,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+KHM,2016,2017,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,5502.453367,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+LAO,2016,2017,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,3294.679476,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+MMR,2016,2017,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-21451.777972,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+MYS,2016,2017,NET,NA,False,OBSERVED_REPORTER_WEIGHT_CHANGE,CONDITIONAL_HS_VERSION_SWITCH,259908.23612,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+SGP,2017,2018,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,12845.271725,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+VNM,2017,2018,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,146507.273013,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+PHL,2018,2019,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-63163.640964,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+IDN,2021,2022,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,40086.151163,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+KHM,2021,2022,NET,NA,False,OBSERVED_REPORTER_WEIGHT_CHANGE,CONDITIONAL_HS_VERSION_SWITCH,2979.15278,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+LAO,2021,2022,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-5231.918961,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+MMR,2021,2022,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-2208.999207,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+MYS,2021,2022,NET,NA,False,OBSERVED_REPORTER_WEIGHT_CHANGE,CONDITIONAL_HS_VERSION_SWITCH,-46801.70171,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+VNM,2021,2022,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-83665.562441,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+BRN,2022,2023,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,93.689286,NET depends on both M and X HS versions; a switch in either makes comparison conditional
+PHL,2022,2023,NET,NA,False,CONDITIONAL_INPUT,CONDITIONAL_HS_VERSION_SWITCH,-22134.796217,NET depends on both M and X HS versions; a switch in either makes comparison conditional

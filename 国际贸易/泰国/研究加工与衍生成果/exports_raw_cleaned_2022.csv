@@ -1,0 +1,35 @@
+﻿year,country,country_iso,partner,partner_iso,flow_type,hs_code,hs_desc,qty_ton,qty_unit,value,value_unit,quantity_source_field
+2022,Canada,CAN,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",55634.572,metric ton,28635571.526,USD,qty
+2022,Canada,CAN,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",7389.2080000000005,metric ton,3968147.234,USD,qty
+2022,Canada,CAN,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",11576.204,metric ton,5926261.513,USD,qty
+2022,Canada,CAN,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",109163.102,metric ton,67228686.291,USD,qty
+2022,China,CHN,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",1412.365221,metric ton,6397373.0,USD,qty
+2022,China,CHN,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",67.60543399999999,metric ton,76236.0,USD,qty
+2022,China,CHN,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",7756.990641,metric ton,23497944.0,USD,qty
+2022,China,CHN,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",43976.691776,metric ton,98253917.0,USD,qty
+2022,Germany,DEU,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",465393.886,metric ton,285599871.517,USD,qty
+2022,Germany,DEU,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",21362.20736,metric ton,9871048.107,USD,qty
+2022,Germany,DEU,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",12409.967951,metric ton,4404304.129,USD,qty
+2022,Germany,DEU,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",0.0,metric ton,107578973.281,USD,zero_or_missing_quantity
+2022,Hong Kong SAR,HKG,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",4632.47,metric ton,2120301.814,USD,qty
+2022,Hong Kong SAR,HKG,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",1884.43,metric ton,821276.133,USD,qty
+2022,Hong Kong SAR,HKG,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",11324.0,metric ton,6605293.777,USD,qty
+2022,Japan,JPN,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",116969.043,metric ton,47259974.577,USD,qty
+2022,Japan,JPN,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",117912.24100000001,metric ton,57319949.171,USD,qty
+2022,Japan,JPN,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",31335.964,metric ton,15386878.626,USD,qty
+2022,Japan,JPN,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",297237.271,metric ton,164950318.987,USD,qty
+2022,Mexico,MEX,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",9062.731,metric ton,8712940.0,USD,qty
+2022,Mexico,MEX,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",4743.24,metric ton,7272818.0,USD,qty
+2022,Mexico,MEX,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",2307.1,metric ton,700265.0,USD,qty
+2022,Mexico,MEX,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",135021.516,metric ton,98496009.0,USD,qty
+2022,Rep. of Korea,KOR,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",27950.4546,metric ton,11140506.0,USD,altQty
+2022,Rep. of Korea,KOR,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",47.84,metric ton,19336.0,USD,qty
+2022,Rep. of Korea,KOR,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",20988.538828,metric ton,3210403.0,USD,qty
+2022,USA,USA,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",182737.311325,metric ton,109454421.0,USD,qty
+2022,USA,USA,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",15433.678,metric ton,15550694.0,USD,qty
+2022,USA,USA,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",16941.309,metric ton,8799914.0,USD,altQty
+2022,USA,USA,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",220946.054,metric ton,154630192.0,USD,altQty
+2022,United Kingdom,GBR,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",255129.045,metric ton,128939696.062,USD,altQty
+2022,United Kingdom,GBR,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",25318.356,metric ton,22414347.936,USD,qty
+2022,United Kingdom,GBR,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",11897.558,metric ton,6835461.917,USD,qty
+2022,United Kingdom,GBR,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",191426.913,metric ton,88353815.065,USD,altQty

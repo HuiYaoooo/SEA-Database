@@ -1,0 +1,15 @@
+﻿importer,hs_code,quantity_ton,reported_value_usd,source_frequency,chosen_weight_sources,raw_record_count,estimated_quantity_record_count,estimated_net_weight_record_count,year,source_type
+Indonesia,391510,234436.846,93720320.39,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Indonesia,391520,363.6303,147081.82,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Indonesia,391530,0.025,307.0,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Indonesia,391590,37037.597275,9446467.291,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Malaysia,391510,406553.457458,126310579.434,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Malaysia,391520,4278.351,1598014.251,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Malaysia,391530,25.404439999999997,23619.743,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Malaysia,391590,47395.629215,34518171.059,annual,qty,1,1,1,2025,uncomtrade_2025_world_child_hs
+Philippines,391510,1105.1597,873857.0,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Philippines,391520,10.45,9270.0,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Philippines,391530,886.98465,411255.0,annual,altQty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Philippines,391590,5070.046179999999,1176049.0,annual,altQty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Singapore,391510,40.74,15529.563,annual,qty,1,0,0,2025,uncomtrade_2025_world_child_hs
+Singapore,391590,261.98664,116387.302,annual,qty,1,1,1,2025,uncomtrade_2025_world_child_hs

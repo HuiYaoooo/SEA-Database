@@ -1,0 +1,45 @@
+﻿country_iso3,year,hs_code,country,country_m49,export_qty_ton,export_value_usd,raw_record_count,qty_sources,export_status,reported_zero,numerator_source,reference_scope,note
+HND,2014,391510,Honduras,340.0,2624.172,951312.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2014,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2014,391530,Honduras,340.0,44.865,37204.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2014,391590,Honduras,340.0,14582.637,9429245.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2015,391510,Honduras,340.0,491.742,215561.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2015,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2015,391530,Honduras,340.0,25.956,22208.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2015,391590,Honduras,340.0,1479.035,120717.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2016,391510,Honduras,340.0,252.969,25657.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2016,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2016,391530,Honduras,340.0,17.831,7724.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2016,391590,Honduras,340.0,1886.476,615078.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2017,391510,Honduras,340.0,390.722,13811.1,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2017,391520,Honduras,340.0,0.00545,15.96,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2017,391530,Honduras,340.0,60.29587,22769.19,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2017,391590,Honduras,340.0,4366.5218700000005,2307974.25,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2018,391510,Honduras,340.0,59.046,14936.53,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2018,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2018,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2018,391590,Honduras,340.0,4148.3337,2838498.8,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2019,391510,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2019,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2019,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2019,391590,Honduras,340.0,633.64652,177801.19,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2020,391510,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2020,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2020,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2020,391590,Honduras,340.0,11910.421900000001,8003270.55,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2021,391510,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2021,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2021,391530,Honduras,340.0,8.24,5500.0,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2021,391590,Honduras,340.0,959.2584899999999,515038.63,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2022,391510,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2022,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2022,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2022,391590,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2023,391510,Honduras,340.0,124.88,80873.56,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2023,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2023,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2023,391590,Honduras,340.0,18914.283460000002,13696817.17,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2024,391510,Honduras,340.0,630.3820999999999,376812.13,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."
+HND,2024,391520,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2024,391530,Honduras,,,,,,missing,False,missing,country_partner_world_total_export,No target-year partner=World total-export HS6 row was found; value remains missing.
+HND,2024,391590,Honduras,340.0,16391.46894,12015422.72,1.0,netWgt,exact_year,False,partner_world_total_export,country_partner_world_total_export,"Total export record; separate re-export, if any, is not added."

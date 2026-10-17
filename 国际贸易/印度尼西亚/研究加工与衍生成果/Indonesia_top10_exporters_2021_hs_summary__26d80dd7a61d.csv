@@ -1,0 +1,41 @@
+﻿importer,importer_iso3,year,annual_rank,source_country,source_country_iso3,partnerCode,is_specific_country,hs_code,trade_to_importer_ton,trade_value_usd,record_status,classificationCode,trade_flow_source
+Indonesia,IDN,2021,1,Netherlands,NLD,528,true,391510,64237.950000000,34914107,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,1,Netherlands,NLD,528,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,1,Netherlands,NLD,528,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,1,Netherlands,NLD,528,true,391590,3545.315000000,1470070,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,2,USA,USA,842,true,391510,20160.006000000,5875631,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,2,USA,USA,842,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,2,USA,USA,842,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,2,USA,USA,842,true,391590,567.271000000,203765,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,3,Singapore,SGP,702,true,391510,15093.014000000,7014169,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,3,Singapore,SGP,702,true,391520,37.518000000,3752,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,3,Singapore,SGP,702,true,391530,25.739000000,7151,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,3,Singapore,SGP,702,true,391590,2090.170000000,544096,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,4,Belgium,BEL,56,true,391510,11422.140000000,6398215,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,4,Belgium,BEL,56,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,4,Belgium,BEL,56,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,4,Belgium,BEL,56,true,391590,5691.440000000,2314124,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,5,Australia,AUS,36,true,391510,15938.932000000,8034014,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,5,Australia,AUS,36,true,391520,55.968000000,35828,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,5,Australia,AUS,36,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,5,Australia,AUS,36,true,391590,126.805000000,41555,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,6,Germany,DEU,276,true,391510,5041.290000000,1895334,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,6,Germany,DEU,276,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,6,Germany,DEU,276,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,6,Germany,DEU,276,true,391590,147.411000000,78429,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,7,New Zealand,NZL,554,true,391510,4711.960000000,2148129,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,7,New Zealand,NZL,554,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,7,New Zealand,NZL,554,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,7,New Zealand,NZL,554,true,391590,34.380000000,13064,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,8,Japan,JPN,392,true,391510,719.019000000,517349,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,8,Japan,JPN,392,true,391520,432.873000000,393648,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,8,Japan,JPN,392,true,391530,0.962000000,770,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,8,Japan,JPN,392,true,391590,3506.788000000,2411299,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,9,Slovenia,SVN,705,true,391510,3535.701000000,1277725,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,9,Slovenia,SVN,705,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,9,Slovenia,SVN,705,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,9,Slovenia,SVN,705,true,391590,218.000000000,68645,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,10,Poland,POL,616,true,391510,1829.740000000,876554,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2021,10,Poland,POL,616,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2021,10,Poland,POL,616,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2021,10,Poland,POL,616,true,391590,,,missing_not_reported,,missing

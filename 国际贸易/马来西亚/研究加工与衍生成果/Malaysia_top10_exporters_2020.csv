@@ -1,0 +1,11 @@
+﻿year,partner_code,partner_iso3,partner_name,is_specific_country,import_weight_ton,import_value_usd,hs6_record_count,hs6_codes_present,missing_weight_record_count,quantity_source_counts,annual_rank,top10_status
+2020,842,USA,USA,true,135064.715,46960376.723,4,391510;391520;391530;391590,0,netWgt:4,1,annual_top10
+2020,826,GBR,United Kingdom,true,52974.136000000006,16565309.253999999,3,391510;391520;391590,0,netWgt:3,2,annual_top10
+2020,276,DEU,Germany,true,44760.707,15274704.992,4,391510;391520;391530;391590,0,netWgt:4,3,annual_top10
+2020,392,JPN,Japan,true,42650.428,17774371.599,4,391510;391520;391530;391590,0,netWgt:4,4,annual_top10
+2020,56,BEL,Belgium,true,35559.6333,11737118.909,4,391510;391520;391530;391590,0,netWgt:4,5,annual_top10
+2020,36,AUS,Australia,true,32504.48,11146408.897,3,391510;391520;391590,0,netWgt:3,6,annual_top10
+2020,528,NLD,Netherlands,true,30673.2092,13277332.889999999,4,391510;391520;391530;391590,0,netWgt:4,7,annual_top10
+2020,705,SVN,Slovenia,true,20352.7764,5734555.555,3,391510;391520;391590,0,netWgt:3,8,annual_top10
+2020,124,CAN,Canada,true,15251.721,5055092.224,4,391510;391520;391530;391590,0,netWgt:4,9,annual_top10
+2020,344,HKG,"China, Hong Kong SAR",true,15135.221,3288602.7490000003,3,391510;391520;391590,0,netWgt:3,10,annual_top10

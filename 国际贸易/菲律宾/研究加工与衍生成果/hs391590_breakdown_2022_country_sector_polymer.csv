@@ -1,0 +1,351 @@
+﻿country,sector,polymer,waste_polymer_ton,share_within_391590
+Australia,Agriculture,ABS,0.0,
+Australia,Agriculture,PA,0.0,
+Australia,Agriculture,PC,0.0,
+Australia,Agriculture,PET,0.0,
+Australia,Agriculture,PP,0.0,
+Australia,Automotive,ABS,0.0,
+Australia,Automotive,PA,0.0,
+Australia,Automotive,PC,0.0,
+Australia,Automotive,PET,0.0,
+Australia,Automotive,PP,0.0,
+Australia,Construction,ABS,24508.459646300667,0.12205128205128213
+Australia,Construction,PA,10297.672120294286,0.05128205128205075
+Australia,Construction,PC,0.0,0.0
+Australia,Construction,PET,0.0,0.0
+Australia,Construction,PP,165998.4745791457,0.8266666666666671
+Australia,Electrical & Electronics,ABS,108894.3295148311,0.24210526315789477
+Australia,Electrical & Electronics,PA,104159.79344896888,0.23157894736842108
+Australia,Electrical & Electronics,PC,0.0,0.0
+Australia,Electrical & Electronics,PET,4734.536065862167,0.010526315789473563
+Australia,Electrical & Electronics,PP,231992.26722724887,0.5157894736842106
+Australia,Houseware,ABS,33863.49631112999,0.26
+Australia,Houseware,PA,0.0,0.0
+Australia,Houseware,PC,0.0,0.0
+Australia,Houseware,PET,0.0,0.0
+Australia,Houseware,PP,96380.72027013918,0.74
+Australia,Packaging,ABS,182.4000597545506,0.0022492127755283503
+Australia,Packaging,PA,547.2001792636878,0.006747638326585495
+Australia,Packaging,PC,0.0,0.0
+Australia,Packaging,PET,37610.89232139194,0.4637876743139903
+Australia,Packaging,PP,42754.57400647076,0.5272154745838958
+Australia,Textile,ABS,0.0,0.0
+Australia,Textile,PA,26552.05960759055,0.14772727272727273
+Australia,Textile,PC,0.0,0.0
+Australia,Textile,PET,120505.50129598788,0.6704545454545455
+Australia,Textile,PP,32679.457978572984,0.18181818181818182
+Belgium,Agriculture,ABS,0.0,0.0
+Belgium,Agriculture,PA,0.0,0.0
+Belgium,Agriculture,PC,0.0,0.0
+Belgium,Agriculture,PET,45.59046598931124,0.018491765385726448
+Belgium,Agriculture,PP,2419.85645258894,0.9815082346142735
+Belgium,Automotive,ABS,3403.948150798755,0.13306038894575226
+Belgium,Automotive,PA,4713.158978029046,0.18423746161719545
+Belgium,Automotive,PC,0.0,0.0
+Belgium,Automotive,PET,2094.737323568464,0.08188331627430906
+Belgium,Automotive,PP,15370.135111683621,0.6008188331627433
+Belgium,Construction,ABS,8916.52084947589,0.12205128205128213
+Belgium,Construction,PA,3746.4373317125173,0.05128205128205075
+Belgium,Construction,PC,0.0,0.0
+Belgium,Construction,PET,0.0,0.0
+Belgium,Construction,PP,60392.56978720644,0.8266666666666671
+Belgium,Electrical & Electronics,ABS,4316.725502689538,0.24210526315789477
+Belgium,Electrical & Electronics,PA,4129.041785181297,0.23157894736842108
+Belgium,Electrical & Electronics,PC,0.0,0.0
+Belgium,Electrical & Electronics,PET,187.6837175082386,0.010526315789473563
+Belgium,Electrical & Electronics,PP,9196.502157903798,0.5157894736842106
+Belgium,Houseware,ABS,10689.610578882883,0.26
+Belgium,Houseware,PA,0.0,0.0
+Belgium,Houseware,PC,0.0,0.0
+Belgium,Houseware,PET,0.0,0.0
+Belgium,Houseware,PP,30424.27626297436,0.7400000000000001
+Belgium,Packaging,ABS,32.378964863403574,0.0022492127755283507
+Belgium,Packaging,PA,97.1368945902171,0.006747638326585494
+Belgium,Packaging,PC,0.0,0.0
+Belgium,Packaging,PET,6676.5425548344565,0.4637876743139903
+Belgium,Packaging,PP,7589.629363982524,0.5272154745838958
+Belgium,Textile,ABS,0.0,0.0
+Belgium,Textile,PA,4713.420632877412,0.14772727272727273
+Belgium,Textile,PC,0.0,0.0
+Belgium,Textile,PET,21391.678256905176,0.6704545454545454
+Belgium,Textile,PP,5801.1330866183525,0.1818181818181818
+Canada,Agriculture,ABS,0.0,0.0
+Canada,Agriculture,PA,0.0,0.0
+Canada,Agriculture,PC,0.0,0.0
+Canada,Agriculture,PET,2421.4707341809467,0.018491765385726444
+Canada,Agriculture,PP,128527.12631269965,0.9815082346142736
+Canada,Automotive,ABS,17143.10832393146,0.13306038894575226
+Canada,Automotive,PA,23736.611525443568,0.18423746161719545
+Canada,Automotive,PC,0.0,0.0
+Canada,Automotive,PET,10549.605122419358,0.08188331627430905
+Canada,Automotive,PP,77407.72758575212,0.6008188331627433
+Canada,Construction,ABS,16119.838523097169,0.12205128205128211
+Canada,Construction,PA,6773.04139625924,0.051282051282050746
+Canada,Construction,PC,0.0,0.0
+Canada,Construction,PET,0.0,0.0
+Canada,Construction,PP,109181.42730770014,0.8266666666666671
+Canada,Electrical & Electronics,ABS,11903.677968132217,0.24210526315789474
+Canada,Electrical & Electronics,PA,11386.126752126467,0.23157894736842105
+Canada,Electrical & Electronics,PC,0.0,0.0
+Canada,Electrical & Electronics,PET,517.5512160057425,0.01052631578947356
+Canada,Electrical & Electronics,PP,25360.00958428168,0.5157894736842106
+Canada,Houseware,ABS,210891.7028247587,0.26
+Canada,Houseware,PA,0.0,0.0
+Canada,Houseware,PC,0.0,0.0
+Canada,Houseware,PET,0.0,0.0
+Canada,Houseware,PP,600230.2311166208,0.74
+Canada,Packaging,ABS,1795.6668376627,0.00224921277552835
+Canada,Packaging,PA,5387.000512988454,0.006747638326585494
+Canada,Packaging,PC,0.0,0.0
+Canada,Packaging,PET,370266.5019260842,0.46378767431399026
+Canada,Packaging,PP,420904.3067481772,0.5272154745838958
+Canada,Textile,ABS,0.0,0.0
+Canada,Textile,PA,45491.57563414179,0.14772727272727273
+Canada,Textile,PC,0.0,0.0
+Canada,Textile,PET,206461.7663395666,0.6704545454545455
+Canada,Textile,PP,55989.63154971297,0.18181818181818182
+Hong Kong SAR,Agriculture,ABS,0.0,
+Hong Kong SAR,Agriculture,PA,0.0,
+Hong Kong SAR,Agriculture,PC,0.0,
+Hong Kong SAR,Agriculture,PET,0.0,
+Hong Kong SAR,Agriculture,PP,0.0,
+Hong Kong SAR,Automotive,ABS,6281.066056245908,0.13306038894575223
+Hong Kong SAR,Automotive,PA,8696.860693263567,0.18423746161719542
+Hong Kong SAR,Automotive,PC,0.0,0.0
+Hong Kong SAR,Automotive,PET,3865.2714192282497,0.08188331627430903
+Hong Kong SAR,Automotive,PP,28361.429038587314,0.6008188331627432
+Hong Kong SAR,Construction,ABS,758.9678839678835,0.12205128205128213
+Hong Kong SAR,Construction,PA,318.8940688940652,0.05128205128205075
+Hong Kong SAR,Construction,PC,0.0,0.0
+Hong Kong SAR,Construction,PET,0.0,0.0
+Hong Kong SAR,Construction,PP,5140.572390572387,0.8266666666666672
+Hong Kong SAR,Electrical & Electronics,ABS,6663.235294117645,0.2421052631578948
+Hong Kong SAR,Electrical & Electronics,PA,6373.529411764704,0.23157894736842108
+Hong Kong SAR,Electrical & Electronics,PC,0.0,0.0
+Hong Kong SAR,Electrical & Electronics,PET,289.7058823529377,0.010526315789473563
+Hong Kong SAR,Electrical & Electronics,PP,14195.588235294113,0.5157894736842107
+Hong Kong SAR,Houseware,ABS,48250.72463768117,0.26
+Hong Kong SAR,Houseware,PA,0.0,0.0
+Hong Kong SAR,Houseware,PC,0.0,0.0
+Hong Kong SAR,Houseware,PET,0.0,0.0
+Hong Kong SAR,Houseware,PP,137328.9855072464,0.7400000000000001
+Hong Kong SAR,Packaging,ABS,479.8051552668506,0.0022492127755283503
+Hong Kong SAR,Packaging,PA,1439.4154658006464,0.006747638326585495
+Hong Kong SAR,Packaging,PC,0.0,0.0
+Hong Kong SAR,Packaging,PET,98935.82301603408,0.4637876743139903
+Hong Kong SAR,Packaging,PP,112466.32839456055,0.5272154745838958
+Hong Kong SAR,Textile,ABS,0.0,0.0
+Hong Kong SAR,Textile,PA,14551.136363636362,0.1477272727272727
+Hong Kong SAR,Textile,PC,0.0,0.0
+Hong Kong SAR,Textile,PET,66039.77272727272,0.6704545454545454
+Hong Kong SAR,Textile,PP,17909.090909090908,0.1818181818181818
+Italy,Agriculture,ABS,0.0,0.0
+Italy,Agriculture,PA,0.0,0.0
+Italy,Agriculture,PC,0.0,0.0
+Italy,Agriculture,PET,116.93079199475316,0.018491765385726448
+Italy,Agriculture,PP,6206.4671938465835,0.9815082346142735
+Italy,Automotive,ABS,30655.30060460219,0.13306038894575223
+Italy,Automotive,PA,42445.800837141505,0.18423746161719545
+Italy,Automotive,PC,0.0,0.0
+Italy,Automotive,PET,18864.80037206288,0.08188331627430905
+Italy,Automotive,PP,138420.47273001153,0.6008188331627432
+Italy,Construction,ABS,60173.37193170679,0.12205128205128211
+Italy,Construction,PA,25282.929383069804,0.05128205128205075
+Italy,Construction,PC,0.0,0.0
+Italy,Construction,PET,0.0,0.0
+Italy,Construction,PP,407560.8216550897,0.8266666666666671
+Italy,Electrical & Electronics,ABS,34716.610501517,0.24210526315789477
+Italy,Electrical & Electronics,PA,33207.19265362496,0.23157894736842108
+Italy,Electrical & Electronics,PC,0.0,0.0
+Italy,Electrical & Electronics,PET,1509.417847892026,0.010526315789473563
+Italy,Electrical & Electronics,PP,73961.47454671013,0.5157894736842106
+Italy,Houseware,ABS,68262.27989451576,0.26
+Italy,Houseware,PA,0.0,0.0
+Italy,Houseware,PC,0.0,0.0
+Italy,Houseware,PET,0.0,0.0
+Italy,Houseware,PP,194284.95046900638,0.74
+Italy,Packaging,ABS,260.4029167258198,0.0022492127755283503
+Italy,Packaging,PA,781.2087501775108,0.006747638326585494
+Italy,Packaging,PC,0.0,0.0
+Italy,Packaging,PET,53695.08142886919,0.46378767431399026
+Italy,Packaging,PP,61038.44368053801,0.5272154745838958
+Italy,Textile,ABS,0.0,0.0
+Italy,Textile,PA,37906.97095274337,0.14772727272727273
+Italy,Textile,PC,0.0,0.0
+Italy,Textile,PET,172039.32970860455,0.6704545454545455
+Italy,Textile,PP,46654.73348029954,0.18181818181818182
+Japan,Agriculture,ABS,0.0,0.0
+Japan,Agriculture,PA,0.0,0.0
+Japan,Agriculture,PC,0.0,0.0
+Japan,Agriculture,PET,12652.812861202103,0.018491765385726448
+Japan,Agriculture,PP,671587.582648501,0.9815082346142736
+Japan,Automotive,ABS,54102.80484529541,0.13306038894575223
+Japan,Automotive,PA,74911.57593963982,0.18423746161719545
+Japan,Automotive,PC,0.0,0.0
+Japan,Automotive,PET,33294.033750951014,0.08188331627430905
+Japan,Automotive,PP,244294.9726476033,0.6008188331627432
+Japan,Construction,ABS,39232.457929368655,0.12205128205128213
+Japan,Construction,PA,16484.22602074295,0.051282051282050746
+Japan,Construction,PC,0.0,0.0
+Japan,Construction,PET,0.0,0.0
+Japan,Construction,PP,265725.72345437924,0.8266666666666671
+Japan,Electrical & Electronics,ABS,112101.9305282666,0.24210526315789477
+Japan,Electrical & Electronics,PA,107227.93354877674,0.23157894736842108
+Japan,Electrical & Electronics,PC,0.0,0.0
+Japan,Electrical & Electronics,PET,4873.996979489795,0.010526315789473563
+Japan,Electrical & Electronics,PP,238825.85199500274,0.5157894736842106
+Japan,Houseware,ABS,284085.68418524653,0.26
+Japan,Houseware,PA,0.0,0.0
+Japan,Houseware,PC,0.0,0.0
+Japan,Houseware,PET,0.0,0.0
+Japan,Houseware,PP,808551.5626810862,0.74
+Japan,Packaging,ABS,623.9139103573418,0.0022492127755283507
+Japan,Packaging,PA,1871.7417310721482,0.006747638326585494
+Japan,Packaging,PC,0.0,0.0
+Japan,Packaging,PET,128651.0483156962,0.4637876743139903
+Japan,Packaging,PP,146245.42058777492,0.5272154745838958
+Japan,Textile,ABS,0.0,0.0
+Japan,Textile,PA,90823.43152795894,0.1477272727272727
+Japan,Textile,PC,0.0,0.0
+Japan,Textile,PET,412198.6507807367,0.6704545454545454
+Japan,Textile,PP,111782.68495748792,0.1818181818181818
+Malaysia,Agriculture,ABS,0.0,0.0
+Malaysia,Agriculture,PA,0.0,0.0
+Malaysia,Agriculture,PC,0.0,0.0
+Malaysia,Agriculture,PET,1318.9708809435886,0.018491765385726444
+Malaysia,Agriculture,PP,70008.50129008478,0.9815082346142736
+Malaysia,Automotive,ABS,0.0,
+Malaysia,Automotive,PA,0.0,
+Malaysia,Automotive,PC,0.0,
+Malaysia,Automotive,PET,0.0,
+Malaysia,Automotive,PP,0.0,
+Malaysia,Construction,ABS,4135.837140637139,0.12205128205128216
+Malaysia,Construction,PA,1737.746697746678,0.05128205128205076
+Malaysia,Construction,PC,0.0,0.0
+Malaysia,Construction,PET,0.0,0.0
+Malaysia,Construction,PP,28012.47676767675,0.8266666666666672
+Malaysia,Electrical & Electronics,ABS,36309.91058823529,0.2421052631578948
+Malaysia,Electrical & Electronics,PA,34731.2188235294,0.23157894736842105
+Malaysia,Electrical & Electronics,PC,0.0,0.0
+Malaysia,Electrical & Electronics,PET,1578.6917647058638,0.010526315789473564
+Malaysia,Electrical & Electronics,PP,77355.89647058822,0.5157894736842106
+Malaysia,Houseware,ABS,170653.147826087,0.26
+Malaysia,Houseware,PA,0.0,0.0
+Malaysia,Houseware,PC,0.0,0.0
+Malaysia,Houseware,PET,0.0,0.0
+Malaysia,Houseware,PP,485705.11304347834,0.74
+Malaysia,Packaging,ABS,844.2973005885124,0.0022492127755283507
+Malaysia,Packaging,PA,2532.891901765703,0.006747638326585494
+Malaysia,Packaging,PC,0.0,0.0
+Malaysia,Packaging,PET,174094.10338136792,0.4637876743139903
+Malaysia,Packaging,PP,197903.28725796624,0.5272154745838958
+Malaysia,Textile,ABS,0.0,0.0
+Malaysia,Textile,PA,35682.02181818181,0.14772727272727273
+Malaysia,Textile,PC,0.0,0.0
+Malaysia,Textile,PET,161941.4836363636,0.6704545454545454
+Malaysia,Textile,PP,43916.33454545454,0.18181818181818182
+"Other Asia, nes",Agriculture,ABS,0.0,
+"Other Asia, nes",Agriculture,PA,0.0,
+"Other Asia, nes",Agriculture,PC,0.0,
+"Other Asia, nes",Agriculture,PET,0.0,
+"Other Asia, nes",Agriculture,PP,0.0,
+"Other Asia, nes",Automotive,ABS,0.0,
+"Other Asia, nes",Automotive,PA,0.0,
+"Other Asia, nes",Automotive,PC,0.0,
+"Other Asia, nes",Automotive,PET,0.0,
+"Other Asia, nes",Automotive,PP,0.0,
+"Other Asia, nes",Construction,ABS,0.0,
+"Other Asia, nes",Construction,PA,0.0,
+"Other Asia, nes",Construction,PC,0.0,
+"Other Asia, nes",Construction,PET,0.0,
+"Other Asia, nes",Construction,PP,0.0,
+"Other Asia, nes",Electrical & Electronics,ABS,0.0,
+"Other Asia, nes",Electrical & Electronics,PA,0.0,
+"Other Asia, nes",Electrical & Electronics,PC,0.0,
+"Other Asia, nes",Electrical & Electronics,PET,0.0,
+"Other Asia, nes",Electrical & Electronics,PP,0.0,
+"Other Asia, nes",Houseware,ABS,0.0,
+"Other Asia, nes",Houseware,PA,0.0,
+"Other Asia, nes",Houseware,PC,0.0,
+"Other Asia, nes",Houseware,PET,0.0,
+"Other Asia, nes",Houseware,PP,0.0,
+"Other Asia, nes",Packaging,ABS,0.0,
+"Other Asia, nes",Packaging,PA,0.0,
+"Other Asia, nes",Packaging,PC,0.0,
+"Other Asia, nes",Packaging,PET,0.0,
+"Other Asia, nes",Packaging,PP,0.0,
+"Other Asia, nes",Textile,ABS,0.0,
+"Other Asia, nes",Textile,PA,0.0,
+"Other Asia, nes",Textile,PC,0.0,
+"Other Asia, nes",Textile,PET,0.0,
+"Other Asia, nes",Textile,PP,0.0,
+Thailand,Agriculture,ABS,0.0,0.0
+Thailand,Agriculture,PA,0.0,0.0
+Thailand,Agriculture,PC,0.0,0.0
+Thailand,Agriculture,PET,1111.9922656966382,0.018491765385726448
+Thailand,Agriculture,PP,59022.4644776801,0.9815082346142736
+Thailand,Automotive,ABS,4294.085392842747,0.13306038894575223
+Thailand,Automotive,PA,5945.656697782267,0.18423746161719545
+Thailand,Automotive,PC,0.0,0.0
+Thailand,Automotive,PET,2642.5140879032283,0.08188331627430905
+Thailand,Automotive,PP,19389.44711998996,0.6008188331627433
+Thailand,Construction,ABS,3424.558980114534,0.12205128205128213
+Thailand,Construction,PA,1438.8903277792,0.05128205128205075
+Thailand,Construction,PC,0.0,0.0
+Thailand,Construction,PET,0.0,0.0
+Thailand,Construction,PP,23194.91208380096,0.8266666666666671
+Thailand,Electrical & Electronics,ABS,54664.289958407586,0.24210526315789477
+Thailand,Electrical & Electronics,PA,52287.58169934638,0.23157894736842105
+Thailand,Electrical & Electronics,PC,0.0,0.0
+Thailand,Electrical & Electronics,PET,2376.7082590611717,0.010526315789473563
+Thailand,Electrical & Electronics,PP,116458.70469399878,0.5157894736842106
+Thailand,Houseware,ABS,144634.75333040554,0.26
+Thailand,Houseware,PA,0.0,0.0
+Thailand,Houseware,PC,0.0,0.0
+Thailand,Houseware,PET,0.0,0.0
+Thailand,Houseware,PP,411652.75947884645,0.7399999999999999
+Thailand,Packaging,ABS,307.5200964382727,0.0022492127755283507
+Thailand,Packaging,PA,922.5602893148786,0.006747638326585495
+Thailand,Packaging,PC,0.0,0.0
+Thailand,Packaging,PET,63410.6438855779,0.4637876743139904
+Thailand,Packaging,PP,72082.71060513801,0.5272154745838958
+Thailand,Textile,ABS,0.0,0.0
+Thailand,Textile,PA,17906.336088154265,0.1477272727272727
+Thailand,Textile,PC,0.0,0.0
+Thailand,Textile,PET,81267.21763085398,0.6704545454545454
+Thailand,Textile,PP,22038.567493112943,0.18181818181818182
+USA,Agriculture,ABS,0.0,0.0
+USA,Agriculture,PA,0.0,0.0
+USA,Agriculture,PC,0.0,0.0
+USA,Agriculture,PET,36725.63946841104,0.018491765385726448
+USA,Agriculture,PP,1949328.0824092787,0.9815082346142736
+USA,Automotive,ABS,260003.80957962733,0.13306038894575223
+USA,Automotive,PA,360005.274802561,0.18423746161719542
+USA,Automotive,PC,0.0,0.0
+USA,Automotive,PET,160002.34435669368,0.08188331627430903
+USA,Automotive,PP,1174017.2017172412,0.6008188331627432
+USA,Construction,ABS,244484.21760030705,0.12205128205128211
+USA,Construction,PA,102724.46117659847,0.051282051282050746
+USA,Construction,PC,0.0,0.0
+USA,Construction,PET,0.0,0.0
+USA,Construction,PP,1655918.3141667855,0.8266666666666671
+USA,Electrical & Electronics,ABS,180539.11585000594,0.2421052631578948
+USA,Electrical & Electronics,PA,172689.5890739187,0.23157894736842108
+USA,Electrical & Electronics,PC,0.0,0.0
+USA,Electrical & Electronics,PET,7849.526776087123,0.010526315789473563
+USA,Electrical & Electronics,PP,384626.81202827353,0.5157894736842107
+USA,Houseware,ABS,3198524.1595088406,0.26
+USA,Houseware,PA,0.0,0.0
+USA,Houseware,PC,0.0,0.0
+USA,Houseware,PET,0.0,0.0
+USA,Houseware,PP,9103491.838602085,0.74
+USA,Packaging,ABS,27234.28037121761,0.0022492127755283503
+USA,Packaging,PA,81702.84111365819,0.006747638326585493
+USA,Packaging,PC,0.0,0.0
+USA,Packaging,PET,5615708.6125456095,0.46378767431399026
+USA,Packaging,PP,6383715.319014019,0.5272154745838958
+USA,Textile,ABS,0.0,0.0
+USA,Textile,PA,689955.563784484,0.14772727272727273
+USA,Textile,PC,0.0,0.0
+USA,Textile,PET,3131336.789483428,0.6704545454545455
+USA,Textile,PP,849176.0785039804,0.18181818181818182

@@ -1,0 +1,2 @@
+exporter,handling_rule,include_in_lambda,include_in_sector_attribution,include_in_polymer_attribution,sankey_color,note
+"Other Asia, nes",keep_as_grey_unattributed,no,no,no,#B3B3B3,Display as a grey residual exporter node in Sankey and related summary charts.

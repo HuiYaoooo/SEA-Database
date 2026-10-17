@@ -1,0 +1,41 @@
+﻿country,country_iso,hs_code,partner_world_export_qty_ton,partner_world_export_value_usd,myanmar_import_fallback_ton,myanmar_import_fallback_value_usd,export_qty_ton,export_value_usd,numerator_source,reference_scope
+Australia,AUS,391510,40067.615,17670555.597,0.0,0.0,40067.615,17670555.597,partner_world,partner_world
+Australia,AUS,391520,774.318,589925.758,0.0,0.0,774.318,589925.758,partner_world,partner_world
+Australia,AUS,391530,0.0,0.0,0.0,0.0,0.0,0.0,partner_world,partner_world
+Australia,AUS,391590,33481.261,22531745.001,581.812,174543.6,33481.261,22531745.001,partner_world,partner_world
+Canada,CAN,391510,55634.572,28635571.526,1168.013,116801.3,55634.572,28635571.526,partner_world,partner_world
+Canada,CAN,391520,7389.2080000000005,3968147.234,0.0,0.0,7389.2080000000005,3968147.234,partner_world,partner_world
+Canada,CAN,391530,11576.204,5926261.513,0.0,0.0,11576.204,5926261.513,partner_world,partner_world
+Canada,CAN,391590,109163.102,67228686.291,0.0,0.0,109163.102,67228686.291,partner_world,partner_world
+China,CHN,391510,1412.365221,6397373.0,148.646533,29230.42,1412.365221,6397373.0,partner_world,partner_world
+China,CHN,391520,67.60543399999999,76236.0,0.0,0.0,67.60543399999999,76236.0,partner_world,partner_world
+China,CHN,391530,7756.990641,23497944.0,0.8439,4253.39,7756.990641,23497944.0,partner_world,partner_world
+China,CHN,391590,43976.691776,98253917.0,138.177248,132069.5,43976.691776,98253917.0,partner_world,partner_world
+Hong Kong SAR,HKG,391510,4632.47,2120301.814,346.507,37130.7,4632.47,2120301.814,partner_world,partner_world
+Hong Kong SAR,HKG,391520,1884.43,821276.133,0.0,0.0,1884.43,821276.133,partner_world,partner_world
+Hong Kong SAR,HKG,391530,0.0,0.0,0.0,0.0,0.0,0.0,partner_world,partner_world
+Hong Kong SAR,HKG,391590,11324.0,6605293.777,0.0,0.0,11324.0,6605293.777,partner_world,partner_world
+Indonesia,IDN,391510,4453.16318,2728751.997,0.9692,18507.36,4453.16318,2728751.997,partner_world,partner_world
+Indonesia,IDN,391520,0.0024,4.35,0.0,0.0,0.0024,4.35,partner_world,partner_world
+Indonesia,IDN,391530,611.0686999999999,321491.195,0.0,0.0,611.0686999999999,321491.195,partner_world,partner_world
+Indonesia,IDN,391590,28828.86706,23807407.852,0.0,0.0,28828.86706,23807407.852,partner_world,partner_world
+Malaysia,MYS,391510,3895.7286000000004,2273638.541,0.0,0.0,3895.7286000000004,2273638.541,partner_world,partner_world
+Malaysia,MYS,391520,862.101,494873.705,0.0,0.0,862.101,494873.705,partner_world,partner_world
+Malaysia,MYS,391530,965.913,195446.503,0.0,0.0,965.913,195446.503,partner_world,partner_world
+Malaysia,MYS,391590,10331.991,7259915.725,189.183,63227.55,10331.991,7259915.725,partner_world,partner_world
+Rep. of Korea,KOR,391510,27950.4546,11140506.0,16.8,16800.0,27950.4546,11140506.0,partner_world,partner_world
+Rep. of Korea,KOR,391520,0.0,0.0,0.0,0.0,0.0,0.0,partner_world,partner_world
+Rep. of Korea,KOR,391530,47.84,19336.0,0.4328,1033.42,47.84,19336.0,partner_world,partner_world
+Rep. of Korea,KOR,391590,20988.538828,3210403.0,0.0,0.0,20988.538828,3210403.0,partner_world,partner_world
+Thailand,THA,391510,1598.724,391895.6,32.592,5768.0,1598.724,391895.6,partner_world,partner_world
+Thailand,THA,391520,0.43157799999999996,555.021,0.0,0.0,0.43157799999999996,555.021,partner_world,partner_world
+Thailand,THA,391530,12550.321781999999,13965983.386,0.032,386.97,12550.321781999999,13965983.386,partner_world,partner_world
+Thailand,THA,391590,54948.466533,47952332.644,6505.91004,1407277.92,54948.466533,47952332.644,partner_world,partner_world
+USA,USA,391510,182737.311325,109454421.0,2762.298,278995.6,182737.311325,109454421.0,partner_world,partner_world
+USA,USA,391520,15433.678,15550694.0,0.0,0.0,15433.678,15550694.0,partner_world,partner_world
+USA,USA,391530,16941.309,8799914.0,0.2608,340.16,16941.309,8799914.0,partner_world,partner_world
+USA,USA,391590,220946.054,154630192.0,0.05553,474.09,220946.054,154630192.0,partner_world,partner_world
+Vietnam,VNM,391510,7023.548014000001,4268329.934,43.332,82981.9,7023.548014000001,4268329.934,partner_world,partner_world
+Vietnam,VNM,391520,38.251166,31208.684,0.0,0.0,38.251166,31208.684,partner_world,partner_world
+Vietnam,VNM,391530,526.88802,372639.85,12.750293,49509.83,526.88802,372639.85,partner_world,partner_world
+Vietnam,VNM,391590,27181.145504,17230999.778,14.7634,31438.34,27181.145504,17230999.778,partner_world,partner_world

@@ -1,0 +1,41 @@
+﻿importer,importer_iso3,year,annual_rank,source_country,source_country_iso3,partnerCode,is_specific_country,hs_code,trade_to_importer_ton,trade_value_usd,record_status,classificationCode,trade_flow_source
+Indonesia,IDN,2016,1,USA,USA,842,true,391510,1085.419000000,264038,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,1,USA,USA,842,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,1,USA,USA,842,true,391530,18.901000000,5670,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,1,USA,USA,842,true,391590,49180.731000000,20460833,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,2,Marshall Isds,MHL,584,true,391510,,,missing_not_reported,,missing
+Indonesia,IDN,2016,2,Marshall Isds,MHL,584,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,2,Marshall Isds,MHL,584,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,2,Marshall Isds,MHL,584,true,391590,30147.648000000,9682890,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,3,Australia,AUS,36,true,391510,9756.818000000,3833115,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,3,Australia,AUS,36,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,3,Australia,AUS,36,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,3,Australia,AUS,36,true,391590,3098.183000000,1400056,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,4,Rep. of Korea,KOR,410,true,391510,4241.960000000,860855,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,4,Rep. of Korea,KOR,410,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,4,Rep. of Korea,KOR,410,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,4,Rep. of Korea,KOR,410,true,391590,19.229000000,150516,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,5,Canada,CAN,124,true,391510,4100.872000000,646065,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,5,Canada,CAN,124,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,5,Canada,CAN,124,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,5,Canada,CAN,124,true,391590,21.153000000,39418,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,6,United Kingdom,GBR,826,true,391510,3847.970000000,495188,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,6,United Kingdom,GBR,826,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,6,United Kingdom,GBR,826,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,6,United Kingdom,GBR,826,true,391590,0.043000000,404,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,7,New Zealand,NZL,554,true,391510,2682.540000000,1034557,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,7,New Zealand,NZL,554,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,7,New Zealand,NZL,554,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,7,New Zealand,NZL,554,true,391590,,,missing_not_reported,,missing
+Indonesia,IDN,2016,8,Singapore,SGP,702,true,391510,2042.186000000,577319,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,8,Singapore,SGP,702,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,8,Singapore,SGP,702,true,391530,1.900000000,5444,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,8,Singapore,SGP,702,true,391590,512.098000000,260182,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,9,Netherlands,NLD,528,true,391510,1606.540000000,298590,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,9,Netherlands,NLD,528,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,9,Netherlands,NLD,528,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,9,Netherlands,NLD,528,true,391590,69.920000000,17567,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,10,Belgium,BEL,56,true,391510,1606.020000000,367323,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2016,10,Belgium,BEL,56,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2016,10,Belgium,BEL,56,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2016,10,Belgium,BEL,56,true,391590,,,missing_not_reported,,missing

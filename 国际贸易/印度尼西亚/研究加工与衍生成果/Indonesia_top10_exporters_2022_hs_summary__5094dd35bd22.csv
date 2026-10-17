@@ -1,0 +1,41 @@
+﻿importer,importer_iso3,year,annual_rank,source_country,source_country_iso3,partnerCode,is_specific_country,hs_code,trade_to_importer_ton,trade_value_usd,record_status,classificationCode,trade_flow_source
+Indonesia,IDN,2022,1,Netherlands,NLD,528,true,391510,67856.950000000,40571221,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,1,Netherlands,NLD,528,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,1,Netherlands,NLD,528,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,1,Netherlands,NLD,528,true,391590,11861.120000000,4804666,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,2,Germany,DEU,276,true,391510,24984.170000000,14742109,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,2,Germany,DEU,276,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,2,Germany,DEU,276,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,2,Germany,DEU,276,true,391590,646.780000000,297573,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,3,Belgium,BEL,56,true,391510,15111.200000000,8121025,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,3,Belgium,BEL,56,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,3,Belgium,BEL,56,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,3,Belgium,BEL,56,true,391590,5034.539000000,2088903,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,4,USA,USA,842,true,391510,16912.773000000,5753009,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,4,USA,USA,842,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,4,USA,USA,842,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,4,USA,USA,842,true,391590,752.315000000,337040,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,5,Singapore,SGP,702,true,391510,10423.813000000,4983091,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,5,Singapore,SGP,702,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,5,Singapore,SGP,702,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,5,Singapore,SGP,702,true,391590,1624.915000000,310104,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,6,Australia,AUS,36,true,391510,9201.420000000,4966850,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,6,Australia,AUS,36,true,391520,29.841000000,19546,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,6,Australia,AUS,36,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,6,Australia,AUS,36,true,391590,257.170000000,106047,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,7,Slovenia,SVN,705,true,391510,7275.351000000,4014651,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,7,Slovenia,SVN,705,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,7,Slovenia,SVN,705,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,7,Slovenia,SVN,705,true,391590,614.330000000,261905,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,8,New Zealand,NZL,554,true,391510,5870.239000000,3214895,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,8,New Zealand,NZL,554,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,8,New Zealand,NZL,554,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,8,New Zealand,NZL,554,true,391590,,,missing_not_reported,,missing
+Indonesia,IDN,2022,9,Japan,JPN,392,true,391510,853.270000000,643952,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,9,Japan,JPN,392,true,391520,1442.364000000,993421,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,9,Japan,JPN,392,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,9,Japan,JPN,392,true,391590,3124.316000000,2312394,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,10,Poland,POL,616,true,391510,2893.040000000,1662861,observed_importer_reported,H6,importer_reported
+Indonesia,IDN,2022,10,Poland,POL,616,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2022,10,Poland,POL,616,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2022,10,Poland,POL,616,true,391590,,,missing_not_reported,,missing

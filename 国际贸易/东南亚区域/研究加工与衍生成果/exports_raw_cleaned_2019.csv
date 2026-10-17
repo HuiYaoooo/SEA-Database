@@ -1,0 +1,33 @@
+﻿year,country,country_iso,partner,partner_iso,flow_type,hs_code,hs_desc,qty,qty_unit,value,value_unit
+2019,Australia,AUS,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",35290.847,metric ton,8708624.069,USD
+2019,Australia,AUS,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",967.7315,metric ton,271689.408,USD
+2019,Australia,AUS,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",38.6985,metric ton,4134.844,USD
+2019,Australia,AUS,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",0.0,metric ton,18888117.326,USD
+2019,Japan,JPN,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",159458.044,metric ton,54404769.677,USD
+2019,Japan,JPN,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",121703.546,metric ton,56476469.836,USD
+2019,Japan,JPN,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",64640.77,metric ton,20328390.977,USD
+2019,Japan,JPN,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",552633.762,metric ton,221621476.282,USD
+2019,Mexico,MEX,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",58028.744059,metric ton,20367900.0,USD
+2019,Mexico,MEX,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",11626.936242,metric ton,6555228.0,USD
+2019,Mexico,MEX,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",3308.110403,metric ton,1310122.0,USD
+2019,Mexico,MEX,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",220129.98173300002,metric ton,89225036.0,USD
+2019,Netherlands,NLD,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",186136.285,metric ton,61513587.625,USD
+2019,Netherlands,NLD,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",3556.85,metric ton,2008549.927,USD
+2019,Netherlands,NLD,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",13626.902,metric ton,6094000.054,USD
+2019,Netherlands,NLD,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",184495.808,metric ton,87787539.279,USD
+2019,Singapore,SGP,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",16669.25,metric ton,5389155.591,USD
+2019,Singapore,SGP,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",237.99,metric ton,281035.079,USD
+2019,Singapore,SGP,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",1058.35,metric ton,524493.018,USD
+2019,Singapore,SGP,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",0.0,metric ton,6877602.485,USD
+2019,Spain,ESP,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",0.0,metric ton,15054476.073,USD
+2019,Spain,ESP,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",628.5626,metric ton,346676.096,USD
+2019,Spain,ESP,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",3019.891346,metric ton,1561822.706,USD
+2019,Spain,ESP,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",0.0,metric ton,23965142.692,USD
+2019,USA,USA,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",263891.110206,metric ton,107120676.0,USD
+2019,USA,USA,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",0.0,metric ton,23984040.0,USD
+2019,USA,USA,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",0.0,metric ton,15362327.0,USD
+2019,USA,USA,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",317569.826214,metric ton,132094870.0,USD
+2019,United Kingdom,GBR,World,W00,Export,391510,"Ethylene polymers; waste, parings and scrap",0.0,metric ton,65525160.18,USD
+2019,United Kingdom,GBR,World,W00,Export,391520,"Styrene polymers; waste, parings and scrap",11009.197,metric ton,5420110.792,USD
+2019,United Kingdom,GBR,World,W00,Export,391530,"Vinyl chloride polymers; waste, parings and scrap",44820.718,metric ton,19897521.093,USD
+2019,United Kingdom,GBR,World,W00,Export,391590,"Plastics n.e.c. in heading no. 3915; waste, parings and scrap",0.0,metric ton,42664139.45,USD

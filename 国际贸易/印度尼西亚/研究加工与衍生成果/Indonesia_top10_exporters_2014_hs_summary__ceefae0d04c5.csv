@@ -1,0 +1,41 @@
+﻿importer,importer_iso3,year,annual_rank,source_country,source_country_iso3,partnerCode,is_specific_country,hs_code,trade_to_importer_ton,trade_value_usd,record_status,classificationCode,trade_flow_source
+Indonesia,IDN,2014,1,USA,USA,842,true,391510,790.573000000,199210,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,1,USA,USA,842,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,1,USA,USA,842,true,391530,35.719000000,12966,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,1,USA,USA,842,true,391590,54296.743000000,31469191,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,2,Australia,AUS,36,true,391510,6911.673000000,2600847,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,2,Australia,AUS,36,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,2,Australia,AUS,36,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,2,Australia,AUS,36,true,391590,13121.378000000,7992770,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,3,United Kingdom,GBR,826,true,391510,7936.947000000,2547758,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,3,United Kingdom,GBR,826,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,3,United Kingdom,GBR,826,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,3,United Kingdom,GBR,826,true,391590,3036.205000000,706102,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,4,Netherlands,NLD,528,true,391510,4495.090000000,831893,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,4,Netherlands,NLD,528,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,4,Netherlands,NLD,528,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,4,Netherlands,NLD,528,true,391590,111.100000000,89514,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,5,Singapore,SGP,702,true,391510,2044.168000000,511512,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,5,Singapore,SGP,702,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,5,Singapore,SGP,702,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,5,Singapore,SGP,702,true,391590,1629.761000000,601129,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,6,Rep. of Korea,KOR,410,true,391510,2152.123000000,628816,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,6,Rep. of Korea,KOR,410,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,6,Rep. of Korea,KOR,410,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,6,Rep. of Korea,KOR,410,true,391590,217.106000000,267900,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,7,Greece,GRC,300,true,391510,1875.550000000,377245,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,7,Greece,GRC,300,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,7,Greece,GRC,300,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,7,Greece,GRC,300,true,391590,139.880000000,41964,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,8,New Zealand,NZL,554,true,391510,1692.935000000,774879,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,8,New Zealand,NZL,554,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,8,New Zealand,NZL,554,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,8,New Zealand,NZL,554,true,391590,,,missing_not_reported,,missing
+Indonesia,IDN,2014,9,Mexico,MEX,484,true,391510,118.915000000,47566,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,9,Mexico,MEX,484,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,9,Mexico,MEX,484,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,9,Mexico,MEX,484,true,391590,1018.711000000,650147,observed_importer_reported,H4,importer_reported
+Indonesia,IDN,2014,10,"China, Hong Kong SAR",HKG,344,true,391510,,,missing_not_reported,,missing
+Indonesia,IDN,2014,10,"China, Hong Kong SAR",HKG,344,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2014,10,"China, Hong Kong SAR",HKG,344,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2014,10,"China, Hong Kong SAR",HKG,344,true,391590,729.585000000,199808,observed_importer_reported,H4,importer_reported

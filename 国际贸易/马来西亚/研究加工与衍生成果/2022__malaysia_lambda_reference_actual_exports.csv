@@ -1,0 +1,24 @@
+﻿country,country_iso,year,hs_code,export_qty_ton,export_value_usd,reference_scope
+Australia,AUS,2022,391510,21202.294,7520540.526,actual_exporter_view_to_malaysia
+Australia,AUS,2022,391520,759.83,583845.98,actual_exporter_view_to_malaysia
+Australia,AUS,2022,391590,4468.513,1464961.548,actual_exporter_view_to_malaysia
+Japan,JPN,2022,391510,18490.0,6541020.016,actual_exporter_view_to_malaysia
+Japan,JPN,2022,391520,76483.1,34254262.62,actual_exporter_view_to_malaysia
+Japan,JPN,2022,391530,10.692,5916.433,actual_exporter_view_to_malaysia
+Japan,JPN,2022,391590,83732.39,43200883.1,actual_exporter_view_to_malaysia
+Netherlands,NLD,2022,391510,30012.5,10499384.51,actual_exporter_view_to_malaysia
+Netherlands,NLD,2022,391590,1859.49,601604.576,actual_exporter_view_to_malaysia
+Singapore,SGP,2022,391510,16592.1,5804769.332,actual_exporter_view_to_malaysia
+Singapore,SGP,2022,391590,4531.67,1098575.917,actual_exporter_view_to_malaysia
+Spain,ESP,2022,391510,55007.0,14221734.378,actual_exporter_view_to_malaysia
+Spain,ESP,2022,391520,28165.834,9898123.668,actual_exporter_view_to_malaysia
+Spain,ESP,2022,391530,167.8,77766.02,actual_exporter_view_to_malaysia
+Spain,ESP,2022,391590,3929.38,1877387.566,actual_exporter_view_to_malaysia
+USA,USA,2022,391510,25506.633,12549707.0,actual_exporter_view_to_malaysia
+USA,USA,2022,391520,105.756,72000.0,actual_exporter_view_to_malaysia
+USA,USA,2022,391530,804.407,256580.0,actual_exporter_view_to_malaysia
+USA,USA,2022,391590,8766.959,2325352.0,actual_exporter_view_to_malaysia
+United Kingdom,GBR,2022,391510,13579.022,3801202.352,actual_exporter_view_to_malaysia
+United Kingdom,GBR,2022,391520,140.96,67065.062,actual_exporter_view_to_malaysia
+United Kingdom,GBR,2022,391530,51.64,24632.02,actual_exporter_view_to_malaysia
+United Kingdom,GBR,2022,391590,1809.054,489830.098,actual_exporter_view_to_malaysia

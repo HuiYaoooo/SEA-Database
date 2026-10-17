@@ -1,0 +1,2 @@
+﻿country,year,sector,hs_code,trade_to_importer_ton,adjusted_sector_share,attributed_trade_ton,note
+"Other Asia, nes",2022,Unattributed,unattributed,598.599,1.0,598.599,Residual exporter kept gray and left unattributed by design.

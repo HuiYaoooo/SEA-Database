@@ -1,0 +1,71 @@
+﻿country,sector,attributed_trade_ton,structured_trade_ton,share_pct,fill_type
+USA,Packaging,40011.49518097323,82496.85609999999,48.500630293683685,structured
+USA,Construction,12111.057615856384,82496.85609999999,14.680629285043004,structured
+USA,Electrical & Electronics,1336.2201796074019,82496.85609999999,1.6197225479570754,structured
+USA,Automotive,1665.2639132328197,82496.85609999999,2.018578636759492,structured
+USA,Agriculture,6484.610111661481,82496.85609999999,7.860433013109068,structured
+USA,Houseware,18440.162640717437,82496.85609999999,22.352564100582057,structured
+USA,Textile,2448.046457951247,82496.85609999999,2.967442122865634,structured
+Netherlands,Packaging,2426.641618362834,46554.65,5.212458086061938,structured
+Netherlands,Construction,35571.96773017594,46554.65,76.40905415501122,structured
+Netherlands,Electrical & Electronics,1365.7125782358114,46554.65,2.9335685656230073,structured
+Netherlands,Automotive,571.2798457241443,46554.65,1.2271166161149192,structured
+Netherlands,Agriculture,4882.385284555721,46554.65,10.487427753308683,structured
+Netherlands,Houseware,1609.071522547907,46554.65,3.4563067761177604,structured
+Netherlands,Textile,127.59142039765047,46554.65,0.2740680477624694,structured
+Japan,Packaging,3005.064255507598,33881.962999999996,8.869215327068265,structured
+Japan,Construction,5002.045038018375,33881.962999999996,14.763150051307166,structured
+Japan,Electrical & Electronics,3791.3821774000708,33881.962999999996,11.189972013723263,structured
+Japan,Automotive,2662.023271553769,33881.962999999996,7.8567563265262095,structured
+Japan,Agriculture,7361.195540044617,33881.962999999996,21.726000763428665,structured
+Japan,Houseware,8388.067832846504,33881.962999999996,24.756735118465553,structured
+Japan,Textile,3672.184884629066,33881.962999999996,10.838170399480887,structured
+Germany,Packaging,0.0,0.0,0.0,structured
+Germany,Construction,0.0,0.0,0.0,structured
+Germany,Electrical & Electronics,0.0,0.0,0.0,structured
+Germany,Automotive,0.0,0.0,0.0,structured
+Germany,Agriculture,0.0,0.0,0.0,structured
+Germany,Houseware,0.0,0.0,0.0,structured
+Germany,Textile,0.0,0.0,0.0,structured
+Spain,Packaging,1562.8678734420523,29788.181000000004,5.246603924697692,structured
+Spain,Construction,21130.86758892792,29788.181000000004,70.93708605076597,structured
+Spain,Electrical & Electronics,1221.4050649406859,29788.181000000004,4.100300937948127,structured
+Spain,Automotive,1789.2590015056855,29788.181000000004,6.006607122152525,structured
+Spain,Agriculture,2892.3912814061,29788.181000000004,9.709862046984675,structured
+Spain,Houseware,1004.9522874459999,29788.181000000004,3.3736611424712364,structured
+Spain,Textile,186.43790233156264,29788.181000000004,0.6258787749797902,structured
+Australia,Packaging,2307.0299437110734,19852.578,11.620807855337848,structured
+Australia,Construction,9865.00301831161,19852.578,49.69129459313349,structured
+Australia,Electrical & Electronics,6002.031384054292,19852.578,30.23300744142293,structured
+Australia,Automotive,0.0,19852.578,0.0,structured
+Australia,Agriculture,0.0,19852.578,0.0,structured
+Australia,Houseware,1428.018328936946,19852.578,7.193112798433261,structured
+Australia,Textile,250.4953249860766,19852.578,1.2617773116724518,structured
+Belgium,Packaging,0.0,0.0,0.0,structured
+Belgium,Construction,0.0,0.0,0.0,structured
+Belgium,Electrical & Electronics,0.0,0.0,0.0,structured
+Belgium,Automotive,0.0,0.0,0.0,structured
+Belgium,Agriculture,0.0,0.0,0.0,structured
+Belgium,Houseware,0.0,0.0,0.0,structured
+Belgium,Textile,0.0,0.0,0.0,structured
+Canada,Packaging,0.0,0.0,0.0,structured
+Canada,Construction,0.0,0.0,0.0,structured
+Canada,Electrical & Electronics,0.0,0.0,0.0,structured
+Canada,Automotive,0.0,0.0,0.0,structured
+Canada,Agriculture,0.0,0.0,0.0,structured
+Canada,Houseware,0.0,0.0,0.0,structured
+Canada,Textile,0.0,0.0,0.0,structured
+Singapore,Packaging,8603.108765075618,13646.11,63.04440433995928,structured
+Singapore,Construction,419.176005266359,13646.11,3.0717618813446395,structured
+Singapore,Electrical & Electronics,560.8101251428159,13646.11,4.109670266052493,structured
+Singapore,Automotive,403.80594981997444,13646.11,2.9591286441335622,structured
+Singapore,Agriculture,0.0,13646.11,0.0,structured
+Singapore,Houseware,3203.4424809669463,13646.11,23.47513306698353,structured
+Singapore,Textile,455.7666737282869,13646.11,3.3399018015264925,structured
+United Kingdom,Packaging,254.86535037306962,10851.723,2.348616439740211,structured
+United Kingdom,Construction,8403.162195144527,10851.723,77.4362024827258,structured
+United Kingdom,Electrical & Electronics,175.48324477058605,10851.723,1.6171002961519205,structured
+United Kingdom,Automotive,334.3748514538546,10851.723,3.0813065487743705,structured
+United Kingdom,Agriculture,69.93092834700175,10851.723,0.644422349768804,structured
+United Kingdom,Houseware,1507.6692038205726,10851.723,13.893362407246965,structured
+United Kingdom,Textile,106.23722609038941,10851.723,0.9789894755919352,structured

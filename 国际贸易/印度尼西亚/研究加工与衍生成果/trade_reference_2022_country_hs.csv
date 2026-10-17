@@ -1,0 +1,41 @@
+﻿country,country_iso,year,hs_code,export_qty_ton,export_value_usd,reference_scope
+Netherlands,NLD,2022,391510,67857.0,40571221.0,trade_to_indonesia
+Netherlands,NLD,2022,391520,0.0,0.0,trade_to_indonesia
+Netherlands,NLD,2022,391530,0.0,0.0,trade_to_indonesia
+Netherlands,NLD,2022,391590,11861.1,4804666.0,trade_to_indonesia
+Germany,DEU,2022,391510,24984.2,14742109.0,trade_to_indonesia
+Germany,DEU,2022,391520,0.0,0.0,trade_to_indonesia
+Germany,DEU,2022,391530,0.0,0.0,trade_to_indonesia
+Germany,DEU,2022,391590,646.78,297573.0,trade_to_indonesia
+Belgium,BEL,2022,391510,15111.2,8121025.0,trade_to_indonesia
+Belgium,BEL,2022,391520,0.0,0.0,trade_to_indonesia
+Belgium,BEL,2022,391530,0.0,0.0,trade_to_indonesia
+Belgium,BEL,2022,391590,5034.54,2088903.0,trade_to_indonesia
+USA,USA,2022,391510,16912.8,5753009.0,trade_to_indonesia
+USA,USA,2022,391520,0.0,0.0,trade_to_indonesia
+USA,USA,2022,391530,0.0,0.0,trade_to_indonesia
+USA,USA,2022,391590,752.315,337040.0,trade_to_indonesia
+Singapore,SGP,2022,391510,10423.8,4983091.0,trade_to_indonesia
+Singapore,SGP,2022,391520,0.0,0.0,trade_to_indonesia
+Singapore,SGP,2022,391530,0.0,0.0,trade_to_indonesia
+Singapore,SGP,2022,391590,1624.92,310104.0,trade_to_indonesia
+Australia,AUS,2022,391510,9201.42,4966850.0,trade_to_indonesia
+Australia,AUS,2022,391520,29.841,19546.0,trade_to_indonesia
+Australia,AUS,2022,391530,0.0,0.0,trade_to_indonesia
+Australia,AUS,2022,391590,257.17,106047.0,trade_to_indonesia
+Slovenia,SVN,2022,391510,7275.35,4014651.0,trade_to_indonesia
+Slovenia,SVN,2022,391520,0.0,0.0,trade_to_indonesia
+Slovenia,SVN,2022,391530,0.0,0.0,trade_to_indonesia
+Slovenia,SVN,2022,391590,614.33,261905.0,trade_to_indonesia
+New Zealand,NZL,2022,391510,5870.24,3214895.0,trade_to_indonesia
+New Zealand,NZL,2022,391520,0.0,0.0,trade_to_indonesia
+New Zealand,NZL,2022,391530,0.0,0.0,trade_to_indonesia
+New Zealand,NZL,2022,391590,0.0,0.0,trade_to_indonesia
+Japan,JPN,2022,391510,853.27,643952.0,trade_to_indonesia
+Japan,JPN,2022,391520,1442.36,993421.0,trade_to_indonesia
+Japan,JPN,2022,391530,0.0,0.0,trade_to_indonesia
+Japan,JPN,2022,391590,3124.321,2312394.0,trade_to_indonesia
+Poland,POL,2022,391510,2893.04,1662861.0,trade_to_indonesia
+Poland,POL,2022,391520,0.0,0.0,trade_to_indonesia
+Poland,POL,2022,391530,0.0,0.0,trade_to_indonesia
+Poland,POL,2022,391590,0.0,0.0,trade_to_indonesia

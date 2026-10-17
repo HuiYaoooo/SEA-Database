@@ -1,0 +1,81 @@
+﻿importer,importer_iso3,year,source_country,source_country_iso3,source_country_m49,annual_rank,is_top10_this_year,hs_code,trade_to_importer_ton,trade_value_usd,trade_flow_source,record_status,classificationCode,partner_basis_note
+Indonesia,IDN,2016,Australia,AUS,36,3,true,391510,9756.818000000,3833115,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Australia,AUS,36,3,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Australia,AUS,36,3,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Australia,AUS,36,3,true,391590,3098.183000000,1400056,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Belgium,BEL,56,10,true,391510,1606.020000000,367323,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Belgium,BEL,56,10,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Belgium,BEL,56,10,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Belgium,BEL,56,10,true,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Canada,CAN,124,5,true,391510,4100.872000000,646065,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Canada,CAN,124,5,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Canada,CAN,124,5,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Canada,CAN,124,5,true,391590,21.153000000,39418,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,France,FRA,251,,false,391510,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,France,FRA,251,,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,France,FRA,251,,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,France,FRA,251,,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Germany,DEU,276,19,false,391510,175.160000000,91085,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Germany,DEU,276,19,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Germany,DEU,276,19,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Germany,DEU,276,19,false,391590,0.012000000,248,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Greece,GRC,300,11,false,391510,1246.790000000,260066,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Greece,GRC,300,11,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Greece,GRC,300,11,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Greece,GRC,300,11,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Honduras,HND,340,14,false,391510,868.452000000,247549,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Honduras,HND,340,14,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Honduras,HND,340,14,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Honduras,HND,340,14,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,"China, Hong Kong SAR",HKG,344,33,false,391510,0.005000000,204,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,"China, Hong Kong SAR",HKG,344,33,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,"China, Hong Kong SAR",HKG,344,33,false,391530,0.001000000,38,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,"China, Hong Kong SAR",HKG,344,33,false,391590,12.962000000,161196,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Japan,JPN,392,13,false,391510,229.224000000,62393,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Japan,JPN,392,13,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Japan,JPN,392,13,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Japan,JPN,392,13,false,391590,695.911000000,190251,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Rep. of Korea,KOR,410,4,true,391510,4241.960000000,860855,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Rep. of Korea,KOR,410,4,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Rep. of Korea,KOR,410,4,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Rep. of Korea,KOR,410,4,true,391590,19.229000000,150516,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Mexico,MEX,484,23,false,391510,94.651000000,9465,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Mexico,MEX,484,23,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Mexico,MEX,484,23,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Mexico,MEX,484,23,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Netherlands,NLD,528,9,true,391510,1606.540000000,298590,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Netherlands,NLD,528,9,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Netherlands,NLD,528,9,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Netherlands,NLD,528,9,true,391590,69.920000000,17567,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,New Zealand,NZL,554,7,true,391510,2682.540000000,1034557,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,New Zealand,NZL,554,7,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,New Zealand,NZL,554,7,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,New Zealand,NZL,554,7,true,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Marshall Isds,MHL,584,2,true,391510,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Marshall Isds,MHL,584,2,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Marshall Isds,MHL,584,2,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Marshall Isds,MHL,584,2,true,391590,30147.648000000,9682890,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Poland,POL,616,17,false,391510,253.840000000,57712,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Poland,POL,616,17,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Poland,POL,616,17,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Poland,POL,616,17,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Singapore,SGP,702,8,true,391510,2042.186000000,577319,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Singapore,SGP,702,8,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Singapore,SGP,702,8,true,391530,1.900000000,5444,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Singapore,SGP,702,8,true,391590,512.098000000,260182,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Slovenia,SVN,705,31,false,391510,21.480000000,4618,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Slovenia,SVN,705,31,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Slovenia,SVN,705,31,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Slovenia,SVN,705,31,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Spain,ESP,724,15,false,391510,628.900000000,133438,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,Spain,ESP,724,15,false,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Spain,ESP,724,15,false,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,Spain,ESP,724,15,false,391590,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,United Kingdom,GBR,826,6,true,391510,3847.970000000,495188,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,United Kingdom,GBR,826,6,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,United Kingdom,GBR,826,6,true,391530,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,United Kingdom,GBR,826,6,true,391590,0.043000000,404,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,USA,USA,842,1,true,391510,1085.419000000,264038,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,USA,USA,842,1,true,391520,,,missing,missing_not_reported,,No importer-reported key; mirror review pending
+Indonesia,IDN,2016,USA,USA,842,1,true,391530,18.901000000,5670,importer_reported,observed_importer_reported,H4,Indonesia reporter import record
+Indonesia,IDN,2016,USA,USA,842,1,true,391590,49180.731000000,20460833,importer_reported,observed_importer_reported,H4,Indonesia reporter import record

@@ -1,0 +1,11 @@
+overlap_rank,importer,top_exporter_count_available,overlap_with_indonesia_count,overlap_exporters,non_overlap_exporters_in_this_country,indonesia_only_exporters_not_in_this_country
+1,Malaysia,8,7,Australia; Japan; Netherlands; Singapore; Spain; USA; United Kingdom,Mexico,
+2,Viet Nam,7,7,Australia; Japan; Netherlands; Singapore; Spain; USA; United Kingdom,,
+3,Thailand,7,6,Japan; Netherlands; Singapore; Spain; USA; United Kingdom,Mexico,Australia
+4,Singapore,5,4,Japan; Netherlands; USA; United Kingdom,Mexico,Australia; Singapore; Spain
+5,Lao People's Dem. Rep.,3,3,Japan; Spain; United Kingdom,,Australia; Netherlands; Singapore; USA
+6,Myanmar,3,3,Japan; Spain; USA,,Australia; Netherlands; Singapore; United Kingdom
+7,Philippines,3,3,Australia; Japan; USA,,Netherlands; Singapore; Spain; United Kingdom
+8,Brunei Darussalam,0,0,,,Australia; Japan; Netherlands; Singapore; Spain; USA; United Kingdom
+9,Cambodia,0,0,,,Australia; Japan; Netherlands; Singapore; Spain; USA; United Kingdom
+10,Timor-Leste,0,0,,,Australia; Japan; Netherlands; Singapore; Spain; USA; United Kingdom

@@ -1,0 +1,11 @@
+﻿year,partner_code,partner_iso3,partner_name,is_specific_country,import_weight_ton,import_value_usd,hs6_record_count,hs6_codes_present,missing_weight_record_count,quantity_source_counts,annual_rank,top10_status
+2023,842,USA,USA,true,101192.99187,47601862.008,4,391510;391520;391530;391590,0,netWgt:4,1,annual_top10
+2023,276,DEU,Germany,true,49730.212,20396132.476,4,391510;391520;391530;391590,0,netWgt:4,2,annual_top10
+2023,724,ESP,Spain,true,38870.37,14047011.263999999,3,391510;391520;391590,0,netWgt:3,3,annual_top10
+2023,826,GBR,United Kingdom,true,36029.904,15539700.993999999,3,391510;391520;391590,0,netWgt:3,4,annual_top10
+2023,56,BEL,Belgium,true,30586.24,12204420.92,4,391510;391520;391530;391590,0,netWgt:4,5,annual_top10
+2023,392,JPN,Japan,true,25362.141,14834068.544,4,391510;391520;391530;391590,0,netWgt:4,6,annual_top10
+2023,528,NLD,Netherlands,true,23888.113,9766889.128,3,391510;391530;391590,0,netWgt:3,7,annual_top10
+2023,36,AUS,Australia,true,22582.0,9450780.603,2,391510;391590,0,netWgt:2,8,annual_top10
+2023,124,CAN,Canada,true,18251.88,8630868.386,3,391510;391520;391590,0,netWgt:3,9,annual_top10
+2023,705,SVN,Slovenia,true,14480.1,3195483.183,2,391510;391590,0,netWgt:2,10,annual_top10

@@ -1,0 +1,9 @@
+case_id,year,metric,value,unit,source_record_ids,status,interpretation
+KHM_NPAP_FIVE_MSW,2022,five_type_collection_fraction,0.540293040,fraction,KH03/KH01,CALIBRATED_SCOPE_LIMITED,Five-type MSW model fraction; not national all-plastic a
+KHM_NPAP_FIVE_MSW,2022,five_type_uncollected_fraction,0.459706960,fraction,KH04/KH01,CALIBRATED_SCOPE_LIMITED,Five-type MSW model fraction
+KHM_NPAP_FIVE_MSW,2022,uncollected_household_burning_fraction,0.625498008,fraction,KH07/KH04,CALIBRATED_SCOPE_LIMITED,Uncollected branch only; not O_input
+KHM_NPAP_FIVE_MSW,2022,uncollected_direct_dump_tonnes,94000,t/y,KH08+KH09,CALIBRATED_SCOPE_LIMITED,Five-type MSW direct uncollected dumping; not all-plastic 5.10
+KHM_NPAP_FIVE_MSW,2022,source_diagram_rightmost_label_sum_tonnes,547600,t/y,KH18+KH19+KH20+KH21+KH22+KH23+KH24+KH25+KH26+KH27,SOURCE_DIAGRAM_ARITHMETIC_ONLY,"Printed rightmost labels; stage exclusivity unresolved, so not a mass-balance PASS"
+SGP_NEA_ADMIN,2022,nea_recycled_share,0.056943057,fraction,SG02/SG01,OFFICIAL_ENDPOINT_DERIVATION,Share of NEA administrative total; not domestic recycling process yield
+SGP_NEA_ADMIN,2022,nea_disposed_share,0.943056943,fraction,SG03/SG01,OFFICIAL_ENDPOINT_DERIVATION,Share of NEA administrative total; treatment technology not resolved
+IDN_INOV_PET_COMPANY,2022,same_cohort_product_yield_or_residue,,,ID01;ID02,NOT_EVALUABLE,"No same-cross-section product/residue/inventory balance; no 4,700 t residual inferred."

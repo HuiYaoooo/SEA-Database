@@ -1,0 +1,75 @@
+﻿country,polymer,attributed_trade_ton,structured_trade_ton,share_pct,fill_type
+Japan,PE,47045.849549000006,119167.46820000002,39.47876904629916,structured
+Japan,PS,8788.336323000003,119167.46820000002,7.374778079744419,structured
+Japan,PVC,447.88764100000003,119167.46820000002,0.3758472406649653,structured
+Japan,PP,40515.74230165198,119167.46820000002,33.99899562660338,structured
+Japan,PET,9638.857349701477,119167.46820000002,8.088497217650442,structured
+Japan,PA,4745.852974410517,119167.46820000002,3.9825071775843233,structured
+Japan,ABS,7984.942061236023,119167.46820000002,6.700605611453296,structured
+Japan,PC,0.0,119167.46820000002,0.0,structured
+Rep. of Korea,PE,0.0,0.0,0.0,structured
+Rep. of Korea,PS,0.0,0.0,0.0,structured
+Rep. of Korea,PVC,0.0,0.0,0.0,structured
+Rep. of Korea,PP,0.0,0.0,0.0,structured
+Rep. of Korea,PET,0.0,0.0,0.0,structured
+Rep. of Korea,PA,0.0,0.0,0.0,structured
+Rep. of Korea,ABS,0.0,0.0,0.0,structured
+Rep. of Korea,PC,0.0,0.0,0.0,structured
+"Other Asia, nes",Unattributed,17685.75751,17685.75751,100.0,structured
+"Other Asia, nes",Unattributed,17685.75751,17685.75751,100.0,residual
+Hong Kong SAR,PE,0.0,0.0,0.0,structured
+Hong Kong SAR,PS,0.0,0.0,0.0,structured
+Hong Kong SAR,PVC,0.0,0.0,0.0,structured
+Hong Kong SAR,PP,0.0,0.0,0.0,structured
+Hong Kong SAR,PET,0.0,0.0,0.0,structured
+Hong Kong SAR,PA,0.0,0.0,0.0,structured
+Hong Kong SAR,ABS,0.0,0.0,0.0,structured
+Hong Kong SAR,PC,0.0,0.0,0.0,structured
+USA,PE,6975.8217540000005,11441.023406,60.972008416149905,structured
+USA,PS,344.014212,11441.023406,3.0068482494283604,structured
+USA,PVC,4.342116,11441.023406,0.03795216429434862,structured
+USA,PP,2474.528801506607,11441.023406,21.62856165654633,structured
+USA,PET,1030.268222711482,11441.023406,9.005035530048646,structured
+USA,PA,161.94465363463382,11441.023406,1.4154734929543575,structured
+USA,ABS,450.103646147277,11441.023406,3.9341204905780525,structured
+USA,PC,0.0,11441.023406,0.0,structured
+Bangladesh,PE,0.0,0.0,0.0,structured
+Bangladesh,PS,0.0,0.0,0.0,structured
+Bangladesh,PVC,0.0,0.0,0.0,structured
+Bangladesh,PP,0.0,0.0,0.0,structured
+Bangladesh,PET,0.0,0.0,0.0,structured
+Bangladesh,PA,0.0,0.0,0.0,structured
+Bangladesh,ABS,0.0,0.0,0.0,structured
+Bangladesh,PC,0.0,0.0,0.0,structured
+Malaysia,PE,0.0,0.0,0.0,structured
+Malaysia,PS,0.0,0.0,0.0,structured
+Malaysia,PVC,0.0,0.0,0.0,structured
+Malaysia,PP,0.0,0.0,0.0,structured
+Malaysia,PET,0.0,0.0,0.0,structured
+Malaysia,PA,0.0,0.0,0.0,structured
+Malaysia,ABS,0.0,0.0,0.0,structured
+Malaysia,PC,0.0,0.0,0.0,structured
+Belgium,PE,0.0,0.0,0.0,structured
+Belgium,PS,0.0,0.0,0.0,structured
+Belgium,PVC,0.0,0.0,0.0,structured
+Belgium,PP,0.0,0.0,0.0,structured
+Belgium,PET,0.0,0.0,0.0,structured
+Belgium,PA,0.0,0.0,0.0,structured
+Belgium,ABS,0.0,0.0,0.0,structured
+Belgium,PC,0.0,0.0,0.0,structured
+Netherlands,PE,5946.483767999999,6885.504520999999,86.36235369338449,structured
+Netherlands,PS,43.737418000000005,6885.504520999999,0.6352100687263497,structured
+Netherlands,PVC,0.0,6885.504520999999,0.0,structured
+Netherlands,PP,626.076193796669,6885.504520999999,9.092669852836615,structured
+Netherlands,PET,103.85050468007191,6885.504520999999,1.5082482970324074,structured
+Netherlands,PA,66.90945822770797,6885.504520999999,0.9717437266019041,structured
+Netherlands,ABS,98.44717829555105,6885.504520999999,1.4297743614182294,structured
+Netherlands,PC,0.0,6885.504520999999,0.0,structured
+United Kingdom,PE,4785.072506,6110.9244770000005,78.30357786305203,structured
+United Kingdom,PS,530.747127,6110.9244770000005,8.685218234943012,structured
+United Kingdom,PVC,0.0,6110.9244770000005,0.0,structured
+United Kingdom,PP,573.4333744237921,6110.9244770000005,9.383741798512691,structured
+United Kingdom,PET,46.83786053593515,6110.9244770000005,0.7664611256810848,structured
+United Kingdom,PA,47.91368816315451,6110.9244770000005,0.7840661154214836,structured
+United Kingdom,ABS,126.91992087711822,6110.9244770000005,2.076934862389696,structured
+United Kingdom,PC,0.0,6110.9244770000005,0.0,structured

@@ -1,0 +1,75 @@
+﻿country,polymer,attributed_trade_ton,structured_trade_ton,share_pct,fill_type
+Japan,PE,754.7744999999999,4958.8535,15.22074608576357,structured
+Japan,PS,0.0,4958.8535,0.0,structured
+Japan,PVC,0.0,4958.8535,0.0,structured
+Japan,PP,2708.6000211587852,4958.8535,54.62149710933758,structured
+Japan,PET,644.3867923477098,4958.8535,12.994672908721942,structured
+Japan,PA,317.2746378728122,4958.8535,6.398145012205184,structured
+Japan,ABS,533.8175486206927,4958.8535,10.764938883971723,structured
+Japan,PC,0.0,4958.8535,0.0,structured
+Australia,PE,0.0,0.0,0.0,structured
+Australia,PS,0.0,0.0,0.0,structured
+Australia,PVC,0.0,0.0,0.0,structured
+Australia,PP,0.0,0.0,0.0,structured
+Australia,PET,0.0,0.0,0.0,structured
+Australia,PA,0.0,0.0,0.0,structured
+Australia,ABS,0.0,0.0,0.0,structured
+Australia,PC,0.0,0.0,0.0,structured
+Belgium,PE,0.0,0.0,0.0,structured
+Belgium,PS,0.0,0.0,0.0,structured
+Belgium,PVC,0.0,0.0,0.0,structured
+Belgium,PP,0.0,0.0,0.0,structured
+Belgium,PET,0.0,0.0,0.0,structured
+Belgium,PA,0.0,0.0,0.0,structured
+Belgium,ABS,0.0,0.0,0.0,structured
+Belgium,PC,0.0,0.0,0.0,structured
+"Other Asia, nes",Unattributed,598.599,598.599,100.0,structured
+"Other Asia, nes",Unattributed,598.599,598.599,100.0,residual
+Thailand,PE,0.0,0.0,0.0,structured
+Thailand,PS,0.0,0.0,0.0,structured
+Thailand,PVC,0.0,0.0,0.0,structured
+Thailand,PP,0.0,0.0,0.0,structured
+Thailand,PET,0.0,0.0,0.0,structured
+Thailand,PA,0.0,0.0,0.0,structured
+Thailand,ABS,0.0,0.0,0.0,structured
+Thailand,PC,0.0,0.0,0.0,structured
+Malaysia,PE,0.0,0.0,0.0,structured
+Malaysia,PS,0.0,0.0,0.0,structured
+Malaysia,PVC,0.0,0.0,0.0,structured
+Malaysia,PP,0.0,0.0,0.0,structured
+Malaysia,PET,0.0,0.0,0.0,structured
+Malaysia,PA,0.0,0.0,0.0,structured
+Malaysia,ABS,0.0,0.0,0.0,structured
+Malaysia,PC,0.0,0.0,0.0,structured
+USA,PE,0.0,8.938519999999999,0.0,structured
+USA,PS,0.0,8.938519999999999,0.0,structured
+USA,PVC,0.0,8.938519999999999,0.0,structured
+USA,PP,5.372712220665116,8.938519999999999,60.1074027989546,structured
+USA,PET,2.2369247298131025,8.938519999999999,25.02567236872662,structured
+USA,PA,0.3516152324129061,8.938519999999999,3.933707508769977,structured
+USA,ABS,0.9772678171088746,8.938519999999999,10.933217323548805,structured
+USA,PC,0.0,8.938519999999999,0.0,structured
+Hong Kong SAR,PE,0.0,0.0,0.0,structured
+Hong Kong SAR,PS,0.0,0.0,0.0,structured
+Hong Kong SAR,PVC,0.0,0.0,0.0,structured
+Hong Kong SAR,PP,0.0,0.0,0.0,structured
+Hong Kong SAR,PET,0.0,0.0,0.0,structured
+Hong Kong SAR,PA,0.0,0.0,0.0,structured
+Hong Kong SAR,ABS,0.0,0.0,0.0,structured
+Hong Kong SAR,PC,0.0,0.0,0.0,structured
+Canada,PE,0.0,0.0,0.0,structured
+Canada,PS,0.0,0.0,0.0,structured
+Canada,PVC,0.0,0.0,0.0,structured
+Canada,PP,0.0,0.0,0.0,structured
+Canada,PET,0.0,0.0,0.0,structured
+Canada,PA,0.0,0.0,0.0,structured
+Canada,ABS,0.0,0.0,0.0,structured
+Canada,PC,0.0,0.0,0.0,structured
+Italy,PE,0.0,0.0,0.0,structured
+Italy,PS,0.0,0.0,0.0,structured
+Italy,PVC,0.0,0.0,0.0,structured
+Italy,PP,0.0,0.0,0.0,structured
+Italy,PET,0.0,0.0,0.0,structured
+Italy,PA,0.0,0.0,0.0,structured
+Italy,ABS,0.0,0.0,0.0,structured
+Italy,PC,0.0,0.0,0.0,structured

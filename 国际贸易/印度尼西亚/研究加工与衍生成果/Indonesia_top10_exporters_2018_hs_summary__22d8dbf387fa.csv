@@ -1,0 +1,41 @@
+﻿importer,importer_iso3,year,annual_rank,source_country,source_country_iso3,partnerCode,is_specific_country,hs_code,trade_to_importer_ton,trade_value_usd,record_status,classificationCode,trade_flow_source
+Indonesia,IDN,2018,1,Marshall Isds,MHL,584,true,391510,,,missing_not_reported,,missing
+Indonesia,IDN,2018,1,Marshall Isds,MHL,584,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,1,Marshall Isds,MHL,584,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2018,1,Marshall Isds,MHL,584,true,391590,92682.390000000,35059714,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,2,USA,USA,842,true,391510,20522.223000000,3533835,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,2,USA,USA,842,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,2,USA,USA,842,true,391530,19.374000000,4673,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,2,USA,USA,842,true,391590,36211.199000000,14013409,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,3,Germany,DEU,276,true,391510,50198.684000000,12020784,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,3,Germany,DEU,276,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,3,Germany,DEU,276,true,391530,41.715000000,17396,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,3,Germany,DEU,276,true,391590,346.626000000,189655,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,4,Netherlands,NLD,528,true,391510,18876.940000000,4704224,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,4,Netherlands,NLD,528,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,4,Netherlands,NLD,528,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2018,4,Netherlands,NLD,528,true,391590,14.636000000,5635,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,5,Australia,AUS,36,true,391510,17023.224000000,6628994,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,5,Australia,AUS,36,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,5,Australia,AUS,36,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2018,5,Australia,AUS,36,true,391590,1615.464000000,724821,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,6,Japan,JPN,392,true,391510,1659.851000000,486859,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,6,Japan,JPN,392,true,391520,4.562000000,4523,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,6,Japan,JPN,392,true,391530,227.551000000,35430,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,6,Japan,JPN,392,true,391590,11382.985766000,5445984,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,7,Singapore,SGP,702,true,391510,11801.415000000,2702339,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,7,Singapore,SGP,702,true,391520,0.001000000,1,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,7,Singapore,SGP,702,true,391530,315.516000000,34831,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,7,Singapore,SGP,702,true,391590,536.071000000,127363,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,8,United Kingdom,GBR,826,true,391510,5717.495000000,1240293,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,8,United Kingdom,GBR,826,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,8,United Kingdom,GBR,826,true,391530,581.220000000,46352,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,8,United Kingdom,GBR,826,true,391590,3971.112000000,696520,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,9,Belgium,BEL,56,true,391510,8209.301000000,1798128,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,9,Belgium,BEL,56,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,9,Belgium,BEL,56,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2018,9,Belgium,BEL,56,true,391590,53.072000000,28134,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,10,New Zealand,NZL,554,true,391510,7768.760000000,2802053,observed_importer_reported,H5,importer_reported
+Indonesia,IDN,2018,10,New Zealand,NZL,554,true,391520,,,missing_not_reported,,missing
+Indonesia,IDN,2018,10,New Zealand,NZL,554,true,391530,,,missing_not_reported,,missing
+Indonesia,IDN,2018,10,New Zealand,NZL,554,true,391590,57.638000000,15692,observed_importer_reported,H5,importer_reported

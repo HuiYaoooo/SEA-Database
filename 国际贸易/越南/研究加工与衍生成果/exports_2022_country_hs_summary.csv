@@ -1,0 +1,37 @@
+﻿country,country_iso,hs_code,partner_world_export_qty_ton,partner_world_export_value_usd,vietnam_import_fallback_ton,vietnam_import_fallback_value_usd,export_qty_ton,export_value_usd,numerator_source,reference_scope
+Bangladesh,BGD,391510,0.0,0.0,84.38028999999999,45754.8,84.38028999999999,45754.8,vietnam_import_fallback,partner_world_with_vietnam_import_fallback
+Bangladesh,BGD,391520,0.0,0.0,0.0,0.0,0.0,0.0,partner_world,partner_world_with_vietnam_import_fallback
+Bangladesh,BGD,391530,0.0,0.0,0.0,0.0,0.0,0.0,partner_world,partner_world_with_vietnam_import_fallback
+Bangladesh,BGD,391590,0.0,0.0,11233.076313,7989301.315,11233.076313,7989301.315,vietnam_import_fallback,partner_world_with_vietnam_import_fallback
+Belgium,BEL,391510,212533.90374,118053164.489,7044.414793999999,3819799.522,212533.90374,118053164.489,partner_world,partner_world_with_vietnam_import_fallback
+Belgium,BEL,391520,11434.93358,11150430.045,26.635113,24242.0,11434.93358,11150430.045,partner_world,partner_world_with_vietnam_import_fallback
+Belgium,BEL,391530,5951.54876,2101860.961,0.0,0.0,5951.54876,2101860.961,partner_world,partner_world_with_vietnam_import_fallback
+Belgium,BEL,391590,158169.566365,76449929.867,591.519855,420706.69,158169.566365,76449929.867,partner_world,partner_world_with_vietnam_import_fallback
+Hong Kong SAR,HKG,391510,4632.47,2120301.814,3727.995695,2021487.461,4632.47,2120301.814,partner_world,partner_world_with_vietnam_import_fallback
+Hong Kong SAR,HKG,391520,1884.43,821276.133,1258.070502,1145035.3,1884.43,821276.133,partner_world,partner_world_with_vietnam_import_fallback
+Hong Kong SAR,HKG,391530,0.0,0.0,84.270889,44389.5,84.270889,44389.5,vietnam_import_fallback,partner_world_with_vietnam_import_fallback
+Hong Kong SAR,HKG,391590,11324.0,6605293.777,11938.662168,8491135.17,11324.0,6605293.777,partner_world,partner_world_with_vietnam_import_fallback
+Japan,JPN,391510,116969.043,47259974.577,47045.849549000006,25510382.177,116969.043,47259974.577,partner_world,partner_world_with_vietnam_import_fallback
+Japan,JPN,391520,117912.24100000001,57319949.171,8788.336323000001,7998721.299,117912.24100000001,57319949.171,partner_world,partner_world_with_vietnam_import_fallback
+Japan,JPN,391530,31335.964,15386878.626,447.887641,235923.8,31335.964,15386878.626,partner_world,partner_world_with_vietnam_import_fallback
+Japan,JPN,391590,297237.271,164950318.987,62885.394687,44725981.773,297237.271,164950318.987,partner_world,partner_world_with_vietnam_import_fallback
+Malaysia,MYS,391510,3895.7286000000004,2273638.541,169.142602,91716.75,3895.7286000000004,2273638.541,partner_world,partner_world_with_vietnam_import_fallback
+Malaysia,MYS,391520,862.101,494873.705,74.294651,67619.42,862.101,494873.705,partner_world,partner_world_with_vietnam_import_fallback
+Malaysia,MYS,391530,965.913,195446.503,54.322018,28614.0,965.913,195446.503,partner_world,partner_world_with_vietnam_import_fallback
+Malaysia,MYS,391590,10331.991,7259915.725,7515.432301,5345201.216,10331.991,7259915.725,partner_world,partner_world_with_vietnam_import_fallback
+Netherlands,NLD,391510,291017.772,160798750.361,5946.483768,3224451.784,291017.772,160798750.361,partner_world,partner_world_with_vietnam_import_fallback
+Netherlands,NLD,391520,10134.416000000001,7412141.832,43.737418,39807.696,10134.416000000001,7412141.832,partner_world,partner_world_with_vietnam_import_fallback
+Netherlands,NLD,391530,39621.222,8809245.67,0.0,0.0,39621.222,8809245.67,partner_world,partner_world_with_vietnam_import_fallback
+Netherlands,NLD,391590,227656.274,160254848.638,895.283335,636752.402,227656.274,160254848.638,partner_world,partner_world_with_vietnam_import_fallback
+Rep. of Korea,KOR,391510,27950.4546,11140506.0,20277.724644,10995497.165,27950.4546,11140506.0,partner_world,partner_world_with_vietnam_import_fallback
+Rep. of Korea,KOR,391520,0.0,0.0,901.507286,820508.6,901.507286,820508.6,vietnam_import_fallback,partner_world_with_vietnam_import_fallback
+Rep. of Korea,KOR,391530,47.84,19336.0,285.76354499999997,150525.3,47.84,19336.0,partner_world,partner_world_with_vietnam_import_fallback
+Rep. of Korea,KOR,391590,20988.538828,3210403.0,29239.468590999997,20795988.413,20988.538828,3210403.0,partner_world,partner_world_with_vietnam_import_fallback
+USA,USA,391510,182737.311325,109454421.0,6975.821754,3782605.281,182737.311325,109454421.0,partner_world,partner_world_with_vietnam_import_fallback
+USA,USA,391520,15433.678,15550694.0,344.014212,313105.2,15433.678,15550694.0,partner_world,partner_world_with_vietnam_import_fallback
+USA,USA,391530,16941.309,8799914.0,4.342116,2287.2,16941.309,8799914.0,partner_world,partner_world_with_vietnam_import_fallback
+USA,USA,391590,220946.054,154630192.0,4116.845324,2928024.064,220946.054,154630192.0,partner_world,partner_world_with_vietnam_import_fallback
+United Kingdom,GBR,391510,255129.045,128939696.062,4785.072506,2594682.199,255129.045,128939696.062,partner_world,partner_world_with_vietnam_import_fallback
+United Kingdom,GBR,391520,25318.356,22414347.936,530.747127,483060.524,25318.356,22414347.936,partner_world,partner_world_with_vietnam_import_fallback
+United Kingdom,GBR,391530,11897.558,6835461.917,0.0,0.0,11897.558,6835461.917,partner_world,partner_world_with_vietnam_import_fallback
+United Kingdom,GBR,391590,191426.913,88353815.065,795.1048440000001,565502.45,191426.913,88353815.065,partner_world,partner_world_with_vietnam_import_fallback

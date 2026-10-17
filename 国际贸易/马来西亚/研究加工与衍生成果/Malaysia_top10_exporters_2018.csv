@@ -1,0 +1,11 @@
+﻿year,partner_code,partner_iso3,partner_name,is_specific_country,import_weight_ton,import_value_usd,hs6_record_count,hs6_codes_present,missing_weight_record_count,quantity_source_counts,annual_rank,top10_status
+2018,842,USA,USA,true,218134.034,38537095.992,4,391510;391520;391530;391590,0,netWgt:4,1,annual_top10
+2018,392,JPN,Japan,true,119010.785,24039874.015,4,391510;391520;391530;391590,0,netWgt:4,2,annual_top10
+2018,826,GBR,United Kingdom,true,112019.17,24370784.309,3,391510;391520;391590,0,netWgt:3,3,annual_top10
+2018,276,DEU,Germany,true,84855.76400000001,17438320.892,3,391510;391520;391590,0,netWgt:3,4,annual_top10
+2018,344,HKG,"China, Hong Kong SAR",true,48383.887,13927645.508,4,391510;391520;391530;391590,0,netWgt:4,5,annual_top10
+2018,36,AUS,Australia,true,44992.549,7237617.164999999,3,391510;391520;391590,0,netWgt:3,6,annual_top10
+2018,56,BEL,Belgium,true,25965.12,5808942.941,3,391510;391530;391590,0,netWgt:3,7,annual_top10
+2018,724,ESP,Spain,true,22469.11,5484837.881,4,391510;391520;391530;391590,0,netWgt:4,8,annual_top10
+2018,233,EST,Estonia,true,20766.85,3171162.3929999997,3,391510;391520;391590,0,netWgt:3,9,annual_top10
+2018,251,FRA,France,true,19952.971,4558796.055,3,391510;391520;391590,0,netWgt:3,10,annual_top10
