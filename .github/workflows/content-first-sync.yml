@@ -1,0 +1,64 @@
+name: Apply content-first database sync
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify and apply classified payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          payload=".sync/content-first-20261017.tar.gz"
+          expected="fe73be8052e4f5cb7560e775e236e07922bf95262a2a0a3002033a3a138772da"
+          printf '%s  %s\n' "$expected" "$payload" | sha256sum -c -
+
+          stage="$(mktemp -d)"
+          tar -xzf "$payload" -C "$stage"
+          python3 - "$stage" <<'PY'
+          import hashlib
+          import json
+          import pathlib
+          import sys
+
+          root = pathlib.Path(sys.argv[1])
+          manifest = json.loads((root / ".payload-manifest.json").read_text(encoding="utf-8"))
+          if manifest["file_count"] != 540 or manifest["international_trade_files"] != 526:
+              raise SystemExit("payload count mismatch")
+          for rel, expected in manifest["files"].items():
+              path = root / rel
+              if not path.is_file():
+                  raise SystemExit(f"missing payload member: {rel}")
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              if digest != expected["sha256"] or path.stat().st_size != expected["bytes"]:
+                  raise SystemExit(f"payload member mismatch: {rel}")
+          PY
+          rm "$stage/.payload-manifest.json"
+
+          find 数据 -mindepth 2 -maxdepth 2 -type d \
+            \( -name '废塑料贸易与海关数据' -o -name '国际贸易' \) \
+            -print0 | xargs -0 -r rm -rf
+          rm -f '政策文件/老挝/固废管理与塑料治理综合政策/order_0930_2019_lao_original.pdf'
+          rm -f '数据/斯洛文尼亚/待外部补证/2018-2024__SURS_municipal_plastic_2018_2024.csv'
+          rm -f '数据/斯洛文尼亚/待外部补证/2018-2024__SURS_activity_W074_2018_2024.csv'
+
+          cp -a "$stage"/. .
+          rm -rf .sync
+          rm -f .github/workflows/content-first-sync.yml
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m 'Classify content and add international trade data'
+          git push origin HEAD:main
