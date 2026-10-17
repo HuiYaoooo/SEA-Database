@@ -403,7 +403,7 @@ jobs:
             git push origin HEAD:main
             move_commit="$(git rev-parse HEAD)"
           else
-            move_commit="$(git log -1 --format=%H --grep='^Move review records into a dedicated folder$')"
+            move_commit='3cf1808fc7aa3c61860c44cd2f8ede880407ceba'
             if ! [[ "$move_commit" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Could not resolve the existing move commit" >&2
               exit 1
