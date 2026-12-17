@@ -1,5 +1,0 @@
-﻿country,country_iso,hs_code,partner_world_export_qty_ton,partner_world_export_value_usd,cambodia_import_fallback_ton,cambodia_import_fallback_value_usd,export_qty_ton,export_value_usd,numerator_source,reference_scope
-China,CHN,391510,1412.365221,6397373.0,0.0,0.0,1412.365221,6397373.0,partner_world,partner_world
-China,CHN,391520,67.60543399999999,76236.0,0.0,0.0,67.60543399999999,76236.0,partner_world,partner_world
-China,CHN,391530,7756.990641,23497944.0,0.0085,39.0,7756.990641,23497944.0,partner_world,partner_world
-China,CHN,391590,43976.691776,98253917.0,21.519,59479.66,43976.691776,98253917.0,partner_world,partner_world

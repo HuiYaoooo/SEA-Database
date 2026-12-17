@@ -1,5 +1,0 @@
-﻿year,destination_iso,v1_4_import_t,v1_4_import_status,reason,missing_is_zero,note
-2023,MYS,,NA_NO_WEIGHT,NA_NO_WEIGHT,NO,Do not attach H4 bilateral values to a missing World or H6 fallback.
-2024,LAO,,NA_NO_RECORD,NA_NO_RECORD,NO,Do not attach H4 bilateral values to a missing World or H6 fallback.
-2024,PHL,3445.81171,USABLE_REPORTED_WEIGHT,SELECTED_WORLD_IS_H6_FALLBACK_WITHOUT_SAME_SNAPSHOT_H6_PARTNER_EDGES,NO,Do not attach H4 bilateral values to a missing World or H6 fallback.
-2024,VNM,,NA_NO_RECORD,NA_NO_RECORD,NO,Do not attach H4 bilateral values to a missing World or H6 fallback.

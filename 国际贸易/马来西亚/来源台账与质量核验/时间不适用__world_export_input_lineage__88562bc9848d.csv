@@ -1,5 +1,0 @@
-﻿input_role,path,sha256,encoding,row_count,column_count,confirmed_empty_trailing_field_rows,nonempty_trailing_field_rows
-partner_world_export_391510,/Users/hui/Documents/SJTU/research_group/小论文/WORLD-UN_comtrade/partner-world-1119/2014-2024_world_export_391510.csv,08af8b4edf71744a802cfb0512f48fc2b74a12924dc49126ecd21970d0bc5598,latin-1,1186,47,1186,0
-partner_world_export_391520,/Users/hui/Documents/SJTU/research_group/小论文/WORLD-UN_comtrade/partner-world-1119/2014-2024_world_export_391520.csv,bbc466e5f234b1e59160accd63348bc9153d739758ef161f7ac0d2fd8500c005,latin-1,778,47,778,0
-partner_world_export_391530,/Users/hui/Documents/SJTU/research_group/小论文/WORLD-UN_comtrade/partner-world-1119/2014-2024_world_export_391530.csv,8b1b91c0f349988ab65276db3777aef2184414a6fd1bf69f036edd1c23b600e3,latin-1,812,47,812,0
-partner_world_export_391590,/Users/hui/Documents/SJTU/research_group/小论文/WORLD-UN_comtrade/partner-world-1119/2014-2024_world_export_391590.csv,dd86f6651c1bccbb9b998ff7d1635860991ea0e3a498111612786c61742b3a47,latin-1,1570,47,1570,0

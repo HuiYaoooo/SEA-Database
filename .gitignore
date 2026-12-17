@@ -1,0 +1,33 @@
+# 默认忽略一切，只有以下代码、配置和文档可以进入版本控制。
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/scripts/
+!/sql/
+!/tests/
+!/.github/
+!/legacy/
+/docs/*
+!/docs/*.md
+/scripts/*
+!/scripts/*.py
+/sql/*
+!/sql/*.sql
+/tests/*
+!/tests/test_*.py
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/*.yml
+/legacy/*
+!/legacy/*.yml
+!/legacy/README.md
+
+# 原件、导出物与密钥不入库。
+.env*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.DS_Store
